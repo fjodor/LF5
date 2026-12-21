@@ -6,16 +6,7 @@ subtitle: "Wasserfallmodell, V-Modell, Spiralmodell"
 format:
   revealjs:
     theme: simple
-    # include-after-body: libs/backlink.html     # global gesetzt in _quarto.yml
-    # logo: libs/_Images/logo-AFBB.svg
-    # css: libs/styles.css
     embed-resources: true
-    # title-slide: false   # doesn't exist!
-    # theme: dracula
-    # theme: blood
-    # theme: league
-    # slide-number: speaker
-    # slide-number: true
 execute:
   echo: false
   eval: true
@@ -751,12 +742,15 @@ Es ist in Behörden und regulierten Branchen verbreitet.
 :::
 
 
-## Vielen Dank!
+## <!-- -->
 
-```{r, fig.align = "center", out.width = "50%", out.height = "50%"}
-include_graphics("libs/_Images/coffee.jpg")
-```
+![](libs/_Images/coffee.jpg){fig-align="center" width="50%"}
+
+::: {style="text-align: center; font-size: 1rem;"}
+[©torange.biz](https://torange.biz/cup-coffee-30851) CC-BY 4.0
+:::
 
 ::: {style="color: green; text-align: center; font-size: 2.8rem"}
-**Viel Erfolg bei allem!**
+**Viel Erfolg!**
 :::
+
