@@ -1,0 +1,130 @@
+---
+title: "Willkommen in LF5!"
+title-slide-attributes:
+  data-background-color: "#D7E6F4"
+subtitle: "Software zur Verwaltung von Daten anpassen"
+format:
+  revealjs:
+    theme: simple
+execute:
+  echo: false
+  eval: true
+  freeze: auto
+  warning: false
+  message: false
+callout-appearance: simple
+---
+
+## Willkommen in LF5!
+
+:::: columns
+::: column
+
+![](libs/_Images/perfect-date.jpg)
+
+:::
+
+::: column
+
+`Software zur Verwaltung von Daten anpassen`
+
+<br><br><br><br><br><br>
+
+[Quelle: PunHub / Facebook / Reddit]{style="font-size: 1rem"}
+
+:::
+::::
+
+
+## Willkommen in LF5!
+
+:::: columns
+::: column
+
+![](libs/_Images/xkcd-1179_iso_8601.png)
+
+:::
+
+::: column
+
+`Software zur Verwaltung von Daten anpassen`
+
+<br><br><br><br><br><br><br>
+
+[Quelle: <https://xkcd.com/1179/>]{style="font-size: 1rem"}
+
+:::
+::::
+
+
+## Willkommen in LF5!
+
+`Software zur Verwaltung von Daten anpassen`
+
+### Themenübersicht
+
+:::  {style="font-size: 2rem"}
+
+- IT-Systeme und Softwarelösungen bewerten und auswählen
+- Softwareprojekte planen und Anforderungen analysieren
+- Algorithmen, Programmierung und Modellierung
+- Benutzeroberflächen und Softwarequalität
+- Daten und rechtliche Rahmenbedingungen
+
+:::
+
+
+## Zeitplan und Noten
+
+- 80 Unterrichtseinheiten (UE) vom 04. Januar 2027 bis 24. Juni 2027
+- **Klassenarbeit** am 22. April 2027
+- **Klassenarbeit** am 04. Juni 2027
+
+
+## Gemeinsame Notizen: Hedgedoc
+
+In Hedgedoc können wir gemeinsame Notizen zum Unterricht erstellen:
+
+<https://hedgedoc.c3d2.de/FI26_LF5>
+
+![](libs/_Images/QR_Hedgedoc_LF5-FI26.png)
+
+
+## SuS Vorträge {style="font-size: 1.6rem"}
+
+#### Vorgaben
+
+- ca. 10 Minuten; mit Präsentation
+- Teamarbeit zu zweit möglich: dann tragen beide je einen Teil vor
+
+
+#### Themen
+
+:::: columns
+::: column
+
+**Datum**
+
+:::
+
+::: column
+
+**Datum**
+
+
+:::
+:::: 
+
+
+
+## <!-- -->
+
+![](libs/_Images/coffee.jpg){fig-align="center" width="50%"}
+
+::: {style="text-align: center; font-size: 1rem;"}
+[©torange.biz](https://torange.biz/cup-coffee-30851) CC-BY 4.0
+:::
+
+::: {style="color: green; text-align: center; font-size: 2.8rem"}
+**Viel Erfolg!**
+:::
