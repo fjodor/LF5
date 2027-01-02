@@ -122,7 +122,7 @@
     "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme",
     "title": "IT-Systeme und Softwarelösungen",
     "section": "Betriebssysteme",
-    "text": "Betriebssysteme\n\nWas ist ein Betriebssystem?\n\nGrundlegende Software, die auf Computern und Geräten läuft\nSchnittstelle zwischen Hardware und Anwendungsprogrammen\nVerwaltet Ressourcen wie Speicher, Prozessorzeit und Peripheriegeräte\nBietet Dienste für Anwendungssoftware, z. B. Dateiverwaltung, Netzwerkkommunikation und Sicherheitsfunktionen",
+    "text": "Betriebssysteme\n\nWas ist ein Betriebssystem?\n\n\nGrundlegende Software, die auf Computern und Geräten läuft\nSchnittstelle zwischen Hardware und Anwendungsprogrammen\nVerwaltet Ressourcen wie Speicher, Prozessorzeit und Peripheriegeräte\nBietet Dienste für Anwendungssoftware, z. B. Dateiverwaltung, Netzwerkkommunikation und Sicherheitsfunktionen",
     "crumbs": [
       "02 IT-Systeme und Softwarelösungen"
     ]
@@ -282,7 +282,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#wasserfall-modell-geschichte-einsatz",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Wasserfall-Modell: Geschichte, Einsatz",
-    "text": "Wasserfall-Modell: Geschichte, Einsatz\n\nBereits 1956 von Herbert D. Benington beschrieben\nVortrag 1983 neu aufgelegt\nBeschreibung 1970 von Winston W. Royce (ohne Bezeichnung Wasserfall)\nBegriff “Wasserfallmodell” später von Barry Boehm geprägt\n\n\nGeeignet für Projekte mit stabilen, klar definierten Anforderungen und regulatorischen Vorgaben\nBeispiele: Medizintechnik, Pharmazie, Maschinenbau",
+    "text": "Wasserfall-Modell: Geschichte, Einsatz\n\nBereits 1956 von Herbert D. Benington beschrieben\nVortrag 1983 neu aufgelegt\nBeschreibung 1970 von Winston W. Royce (ohne Bezeichnung Wasserfall)\nBegriff “Wasserfallmodell” später von Barry Boehm geprägt\n\n\n\nGeeignet für Projekte mit stabilen, klar definierten Anforderungen und regulatorischen Vorgaben\nBeispiele: Medizintechnik, Pharmazie, Maschinenbau",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -292,7 +292,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#wasserfall-modell-vorteile",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Wasserfall-Modell: Vorteile",
-    "text": "Wasserfall-Modell: Vorteile\n\nPhasen klar abgegrenzt\nEinfache Möglichkeiten der Planung und Kontrolle\nKosten und Umfang klar abschätzbar\nACHTUNG: Wenn Anforderungen stabil bleiben!",
+    "text": "Wasserfall-Modell: Vorteile\n\n\nPhasen klar abgegrenzt\nEinfache Möglichkeiten der Planung und Kontrolle\nKosten und Umfang klar abschätzbar\nACHTUNG: Wenn Anforderungen stabil bleiben!",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -302,7 +302,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#gescheitertes-wasserfall-projekt-fbi",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Gescheitertes Wasserfall-Projekt: FBI",
-    "text": "Gescheitertes Wasserfall-Projekt: FBI\n\n\n\nGeheimdienst FBI: United States Federal Bureau of Investigation\nProjekt: Virtual Case File (VCF), 2000 - 2005,\nsollte völlig veraltetes Fallmanagement-System ersetzen\nKosten: ca. 170 Millionen US-Dollar\nErgebnis: Projekt abgebrochen, nicht nutzbar\n\n\n\nGründe\n\nWiederholte Veränderungen und Erweiterungen der Anforderungen\nVersuch einer plötzlichen, vollständigen Systemumschaltung ohne Übergangsphase\nZu starres Projektmanagement; mangelhafte Kommunikation\nKlassisches Wasserfall-Problem!",
+    "text": "Gescheitertes Wasserfall-Projekt: FBI\n\n\n\nGeheimdienst FBI: United States Federal Bureau of Investigation\nProjekt: Virtual Case File (VCF), 2000 - 2005,\nsollte völlig veraltetes Fallmanagement-System ersetzen\nKosten: ca. 170 Millionen US-Dollar\nErgebnis: Projekt abgebrochen, nicht nutzbar\n\n\nGründe\n\nWiederholte Veränderungen und Erweiterungen der Anforderungen\nVersuch einer plötzlichen, vollständigen Systemumschaltung ohne Übergangsphase\nZu starres Projektmanagement; mangelhafte Kommunikation\nKlassisches Wasserfall-Problem!",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -312,7 +312,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#wasserfall-modell-nachteile",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Wasserfall-Modell: Nachteile",
-    "text": "Wasserfall-Modell: Nachteile\n\nKlare Abgrenzung der Phasen in komplexen Projekten oft unrealistisch\nFehler werden oft erst am Ende erkannt\nGeringe Flexibilität durch strikten Ablauf",
+    "text": "Wasserfall-Modell: Nachteile\n\n\nKlare Abgrenzung der Phasen in komplexen Projekten oft unrealistisch\nFehler werden oft erst am Ende erkannt\nGeringe Flexibilität durch strikten Ablauf",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -352,7 +352,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#v-modell-geschichte-einsatz",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "V-Modell: Geschichte, Einsatz",
-    "text": "V-Modell: Geschichte, Einsatz\n\nVorgeschlagen von Barry Boehm 1979\nErweiterung des Wasserfall-Modells\nVerwendung auch bei der Entwicklung  mechatronischer Systeme\n\n\nGeeignet für sicherheitskritische Systeme mit klaren, stabilen Anforderungen, hohem Dokumentationsbedarf und verpflichtenden Prüf- und Abnahmeprozessen\nBeispiele: Zugleitsystem, medizinisches Diagnosesystem",
+    "text": "V-Modell: Geschichte, Einsatz\n\nVorgeschlagen von Barry Boehm 1979\nErweiterung des Wasserfall-Modells\nVerwendung auch bei der Entwicklung  mechatronischer Systeme\n\n\n\nGeeignet für sicherheitskritische Systeme mit klaren, stabilen Anforderungen, hohem Dokumentationsbedarf und verpflichtenden Prüf- und Abnahmeprozessen\nBeispiele: Zugleitsystem, medizinisches Diagnosesystem",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -362,7 +362,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#v-modell-vorteile",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "V-Modell: Vorteile",
-    "text": "V-Modell: Vorteile\n\nKlare Struktur, definierter Ablauf\nKlare Zuordnung von Anforderungen und Tests\nGute Fehlererkennung durch Testphasen\nGute Nachvollziehbarkeit und Dokumentation",
+    "text": "V-Modell: Vorteile\n\n\nKlare Struktur, definierter Ablauf\nKlare Zuordnung von Anforderungen und Tests\nGute Fehlererkennung durch Testphasen\nGute Nachvollziehbarkeit und Dokumentation",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -372,7 +372,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#problematisches-v-modell-bundeswehr",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Problematisches V-Modell: Bundeswehr",
-    "text": "Problematisches V-Modell: Bundeswehr\n\n\nHERKULES-Projekt zur Standardisierung und Modernisierung der IT\nLaufzeit 2006 - 2016; Kosten: über 7 Milliarden Euro\nErgebnis: Systeme z. T. nicht nutzbar; z. T. technisch korrekt, aber sinnlos; z. T. vor der Abnahme schon veraltet\nProjekt umgebaut, neu verhandelt; als “teilweise erfolgreich” deklariert\n\n\nGründe\n\nStarre Anforderungen: tausende Seiten, während sich IT-Landschaft schnell veränderte (Smartphones, Cloud, Cyber-Bedrohungen)\nSpäte Tests; Probleme erst am Ende sichtbar\nDokumentationslast: “Papier statt Produkt”\nGeringe Flexibilität; V-Modell schwierig bei riesigen Projekten\n\n\n\n\nVeränderte IT-Landschaft: Sicherheitsstandards, Hardware-Generationen, Kommunikationswege",
+    "text": "Problematisches V-Modell: Bundeswehr\n\n\nHERKULES-Projekt zur Standardisierung und Modernisierung der IT\nLaufzeit 2006 - 2016; Kosten: über 7 Milliarden Euro\nErgebnis: Systeme z. T. nicht nutzbar; z. T. technisch korrekt, aber sinnlos; z. T. vor der Abnahme schon veraltet\nProjekt umgebaut, neu verhandelt; als “teilweise erfolgreich” deklariert\n\nGründe\n\nStarre Anforderungen: tausende Seiten, während sich IT-Landschaft schnell veränderte (Smartphones, Cloud, Cyber-Bedrohungen)\nSpäte Tests; Probleme erst am Ende sichtbar\nDokumentationslast: “Papier statt Produkt”\nGeringe Flexibilität; V-Modell schwierig bei riesigen Projekten\n\n\n\nVeränderte IT-Landschaft: Sicherheitsstandards, Hardware-Generationen, Kommunikationswege",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -382,7 +382,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#v-modell-nachteile",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "V-Modell: Nachteile",
-    "text": "V-Modell: Nachteile\n\nHoher Aufwand für Dokumentation\nHohe Abhängigkeit von Testaktivitäten\nGeringe Flexibilität durch fest vorgegebene Phasen\nAnnahme: Alle Anforderungen von Anfang an vollständig und korrekt erfasst\nIn der Praxis oft nicht der Fall!\nMehr Flexibilität durch wiederholte Durchläufe\n(“Mini-Vs”)? Enorm aufwändig",
+    "text": "V-Modell: Nachteile\n\n\nHoher Aufwand für Dokumentation\nHohe Abhängigkeit von Testaktivitäten\nGeringe Flexibilität durch fest vorgegebene Phasen\nAnnahme: Alle Anforderungen von Anfang an vollständig und korrekt erfasst\nIn der Praxis oft nicht der Fall!\nMehr Flexibilität durch wiederholte Durchläufe\n(“Mini-Vs”)? Enorm aufwändig",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -422,7 +422,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#spiral-modell-grundidee",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Spiral-Modell: Grundidee",
-    "text": "Spiral-Modell: Grundidee\n1986 von Barry Boehm beschrieben\nIterativ-inkrementelles Modell\n\nIterativ: Produkt wird in mehreren Durchläufen verbessert\nInkrementell: Produkt wird in Teilen (=Inkrementen) geliefert",
+    "text": "Spiral-Modell: Grundidee\n1986 von Barry Boehm beschrieben\nIterativ-inkrementelles Modell\n\n\nIterativ: Produkt wird in mehreren Durchläufen verbessert\nInkrementell: Produkt wird in Teilen (=Inkrementen) geliefert",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -462,7 +462,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#gescheitertes-softwareprojekt-us-luftfahrtbehörde",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Gescheitertes Softwareprojekt: US-Luftfahrtbehörde",
-    "text": "Gescheitertes Softwareprojekt: US-Luftfahrtbehörde\n\n\nUS-Luftfahrtbehörde FAA (Federal Aviation Administration) wollte  AAS = Advanced Automation System entwickeln\nLaufzeit 1981 - 1994; Kosten &gt; 2,6 Milliarden US-Dollar\nErgebnis: Abbruch; stattdessen inkrementell gesteuerte Teilprojekte\n\n\nGründe\n\nNicht als Spiralmodell konzipiert, aber z. T. so gehandhabt\nStändige Änderungen an Anforderungen: Endlosschleife (Loop of Death)\nMeilensteine ignoriert, Tests aufgeschoben\nUnrealistische Verfügbarkeit (&lt; 3s Ausfallzeit/Jahr); Risikomanagement hätte das früh entschärfen müssen\n\n\n\n\nMeilensteine ignoriert; besser wäre: vertraglich vereinbarte Zwischenstände fixieren Tests aufgeschoben: z. B. viel zu später Belastungstest: zu wenige Displays gleichzeitig stabil betreibbar",
+    "text": "Gescheitertes Softwareprojekt: US-Luftfahrtbehörde\n\n\nUS-Luftfahrtbehörde FAA (Federal Aviation Administration) wollte  AAS = Advanced Automation System entwickeln\nLaufzeit 1981 - 1994; Kosten &gt; 2,6 Milliarden US-Dollar\nErgebnis: Abbruch; stattdessen inkrementell gesteuerte Teilprojekte\n\nGründe\n\nNicht als Spiralmodell konzipiert, aber z. T. so gehandhabt\nStändige Änderungen an Anforderungen: Endlosschleife (Loop of Death)\nMeilensteine ignoriert, Tests aufgeschoben\nUnrealistische Verfügbarkeit (&lt; 3s Ausfallzeit/Jahr); Risikomanagement hätte das früh entschärfen müssen\n\n\n\nMeilensteine ignoriert; besser wäre: vertraglich vereinbarte Zwischenstände fixieren Tests aufgeschoben: z. B. viel zu später Belastungstest: zu wenige Displays gleichzeitig stabil betreibbar",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -472,7 +472,7 @@
     "href": "Softwareentwicklung_Vorgehensmodelle.html#spiral-modell-nachteile",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Spiral-Modell: Nachteile",
-    "text": "Spiral-Modell: Nachteile\n\nHoher Management-Aufwand\nViele Entscheidungen erforderlich -&gt; Verzögerungen\nSetzt Wissen über Risikoanalyse und Risikomanagement voraus;\nin der Praxis oft begrenzt!\nUngeeignet für kleinere Projekte mit geringem Risiko",
+    "text": "Spiral-Modell: Nachteile\n\n\nHoher Management-Aufwand\nViele Entscheidungen erforderlich -&gt; Verzögerungen\nSetzt Wissen über Risikoanalyse und Risikomanagement voraus;\nin der Praxis oft begrenzt!\nUngeeignet für kleinere Projekte mit geringem Risiko",
     "crumbs": [
       "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
@@ -722,7 +722,7 @@
     "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramme",
     "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
     "section": "Anwendungsfalldiagramme",
-    "text": "Anwendungsfalldiagramme\nWas ist ein Anwendungsfall?\n\nVerhalten, das ein modelliertes System nach außen anbietet\nPerspektive: Nutzer\n\n\nWas ist ein Anwendungsfall-Diagramm (Use-Case-Diagramm)?\n\nZeigt das externe Verhalten eines Systems aus Sicht der Nutzer\nBeantwortet die Frage:\nWas soll mein geplantes System eigentlich leisten?",
+    "text": "Anwendungsfalldiagramme\nWas ist ein Anwendungsfall?\n\nVerhalten, das ein modelliertes System nach außen anbietet\nPerspektive: Nutzer\n\nWas ist ein Anwendungsfall-Diagramm (Use-Case-Diagramm)?\n\nZeigt das externe Verhalten eines Systems aus Sicht der Nutzer\nBeantwortet die Frage:\nWas soll mein geplantes System eigentlich leisten?",
     "crumbs": [
       "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
     ]
@@ -792,7 +792,7 @@
     "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-include",
     "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
     "section": "Use-Case-D.: <<include>>",
-    "text": "Use-Case-D.: &lt;&lt;include&gt;&gt;\n\n\nEin Anwendungsfall führt immer einen anderen mit aus\nPflicht-Einbindung\nincludierter Use Case ist wiederverwendbar\nPfeilrichtung: vom Basis-Use-Case zum inkludierten Use-Case",
+    "text": "Use-Case-D.: &lt;&lt;include&gt;&gt;\n\n\n\nEin Anwendungsfall führt immer einen anderen mit aus\nPflicht-Einbindung\nincludierter Use Case ist wiederverwendbar\nPfeilrichtung: vom Basis-Use-Case zum inkludierten Use-Case",
     "crumbs": [
       "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
     ]

@@ -1000,7 +1000,7 @@ margin-right: 0; }
 <section id="theorie-und-praxis" class="slide level2">
 <h2>Theorie und Praxis …</h2>
 <div class="columns">
-<div class="column fragment">
+<div class="column">
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1010,7 +1010,7 @@ margin-right: 0; }
 </div>
 </div>
 </div>
-</div><div class="column fragment">
+</div><div class="column">
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1027,11 +1027,13 @@ margin-right: 0; }
 
 <h3 id="vorgehensmodelle-in-der-softwareentwicklung">Vorgehensmodelle in der Softwareentwicklung</h3>
 <p><br></p>
+<div>
 <ul>
-<li class="fragment">Wasserfall-Modell</li>
-<li class="fragment">V-Modell</li>
-<li class="fragment">Spiral-Modell</li>
+<li>Wasserfall-Modell</li>
+<li>V-Modell</li>
+<li>Spiral-Modell</li>
 </ul>
+</div>
 </section>
 <section id="der-oldie-das-wasserfall-modell" class="slide level2">
 <h2>Der “Oldie”: Das Wasserfall-Modell</h2>
@@ -1075,7 +1077,7 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:30%;">
+</div><div class="column" style="width:30%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1103,7 +1105,7 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:30%;">
+</div><div class="column" style="width:30%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1156,24 +1158,28 @@ display:block!important;
 <li>Beschreibung 1970 von <strong>Winston W. Royce</strong> <br>(ohne Bezeichnung Wasserfall)</li>
 <li>Begriff “Wasserfallmodell” später von <strong>Barry Boehm</strong> geprägt</li>
 </ul>
+<div>
 <ul>
-<li class="fragment">Geeignet für Projekte mit <strong>stabilen, klar definierten Anforderungen</strong> und <strong>regulatorischen Vorgaben</strong></li>
-<li class="fragment">Beispiele: Medizintechnik, Pharmazie, Maschinenbau</li>
+<li>Geeignet für Projekte mit <strong>stabilen, klar definierten Anforderungen</strong> und <strong>regulatorischen Vorgaben</strong></li>
+<li>Beispiele: Medizintechnik, Pharmazie, Maschinenbau</li>
 </ul>
+</div>
 </section>
 <section id="wasserfall-modell-vorteile" class="slide level2">
 <h2>Wasserfall-Modell: Vorteile</h2>
+<div>
 <ul>
-<li class="fragment">Phasen klar abgegrenzt</li>
-<li class="fragment">Einfache Möglichkeiten der Planung und Kontrolle</li>
-<li class="fragment">Kosten und Umfang klar abschätzbar</li>
-<li class="fragment">ACHTUNG: Wenn Anforderungen stabil bleiben!</li>
+<li>Phasen klar abgegrenzt</li>
+<li>Einfache Möglichkeiten der Planung und Kontrolle</li>
+<li>Kosten und Umfang klar abschätzbar</li>
+<li>ACHTUNG: Wenn Anforderungen stabil bleiben!</li>
 </ul>
+</div>
 </section>
 <section id="gescheitertes-wasserfall-projekt-fbi" class="slide level2">
 <h2>Gescheitertes Wasserfall-Projekt: FBI</h2>
 <div style="font-size: 2rem">
-<div class="fragment">
+<div>
 <ul>
 <li>Geheimdienst <strong>FBI</strong>: United States Federal Bureau of Investigation</li>
 <li>Projekt: <strong>Virtual Case File (VCF)</strong>, 2000 - 2005,<br>
@@ -1182,7 +1188,6 @@ sollte völlig veraltetes Fallmanagement-System ersetzen</li>
 <li>Ergebnis: Projekt abgebrochen, nicht nutzbar</li>
 </ul>
 </div>
-<div class="fragment">
 <h3 id="gründe">Gründe</h3>
 <ul>
 <li>Wiederholte Veränderungen und Erweiterungen der Anforderungen</li>
@@ -1191,15 +1196,16 @@ sollte völlig veraltetes Fallmanagement-System ersetzen</li>
 <li><strong>Klassisches Wasserfall-Problem!</strong></li>
 </ul>
 </div>
-</div>
 </section>
 <section id="wasserfall-modell-nachteile" class="slide level2">
 <h2>Wasserfall-Modell: Nachteile</h2>
+<div>
 <ul>
-<li class="fragment">Klare Abgrenzung der Phasen in komplexen Projekten oft unrealistisch</li>
-<li class="fragment">Fehler werden oft erst am Ende erkannt</li>
-<li class="fragment">Geringe Flexibilität durch strikten Ablauf</li>
+<li>Klare Abgrenzung der Phasen in komplexen Projekten oft unrealistisch</li>
+<li>Fehler werden oft erst am Ende erkannt</li>
+<li>Geringe Flexibilität durch strikten Ablauf</li>
 </ul>
+</div>
 </section>
 <section id="wasserfall-modell-frage" class="slide level2">
 <h2>Wasserfall-Modell: Frage</h2>
@@ -1209,10 +1215,10 @@ sollte völlig veraltetes Fallmanagement-System ersetzen</li>
 <strong>B</strong> Inception, Elaboration, Construction, Transition - inkrementell mit Meilensteinen<br>
 <strong>C</strong> Analyse, Design, Implementierung, Test, Wartung - sequentiell ohne Rücksprünge<br>
 <strong>D</strong> Idee, Prototyp, Markteinführung und Skalierung - phasenweise mit Feedback-Schleifen</p>
-<div class="fragment">
+<div>
 <p>Richtig ist <strong>C</strong>.</p>
 </div>
-<div class="fragment">
+<div>
 <p>Wasserfallmodell: Lineare Phasen; jede abgeschlossen, bevor nächste beginnt.<br>
 Vorteile: Klare Struktur, Dokumentation.<br>
 Nachteile: Unflexibel bei Änderungen, Fehler spät erkannt. Heute oft durch agile Methoden ersetzt.</p>
@@ -1257,19 +1263,23 @@ Jeder <strong>Entwicklungsphase</strong> steht eine <strong>Testphase</strong> g
 <li>Erweiterung des Wasserfall-Modells</li>
 <li>Verwendung auch bei der Entwicklung <br> mechatronischer Systeme</li>
 </ul>
+<div>
 <ul>
-<li class="fragment">Geeignet für <strong>sicherheitskritische Systeme</strong> mit klaren, stabilen Anforderungen, hohem Dokumentationsbedarf und verpflichtenden Prüf- und Abnahmeprozessen</li>
-<li class="fragment">Beispiele: Zugleitsystem, medizinisches Diagnosesystem</li>
+<li>Geeignet für <strong>sicherheitskritische Systeme</strong> mit klaren, stabilen Anforderungen, hohem Dokumentationsbedarf und verpflichtenden Prüf- und Abnahmeprozessen</li>
+<li>Beispiele: Zugleitsystem, medizinisches Diagnosesystem</li>
 </ul>
+</div>
 </section>
 <section id="v-modell-vorteile" class="slide level2">
 <h2>V-Modell: Vorteile</h2>
+<div>
 <ul>
-<li class="fragment">Klare Struktur, definierter Ablauf</li>
-<li class="fragment">Klare Zuordnung von Anforderungen und Tests</li>
-<li class="fragment">Gute Fehlererkennung durch Testphasen</li>
-<li class="fragment">Gute Nachvollziehbarkeit und Dokumentation</li>
+<li>Klare Struktur, definierter Ablauf</li>
+<li>Klare Zuordnung von Anforderungen und Tests</li>
+<li>Gute Fehlererkennung durch Testphasen</li>
+<li>Gute Nachvollziehbarkeit und Dokumentation</li>
 </ul>
+</div>
 </section>
 <section id="problematisches-v-modell-bundeswehr" class="slide level2">
 <h2>Problematisches V-Modell: Bundeswehr</h2>
@@ -1280,7 +1290,6 @@ Jeder <strong>Entwicklungsphase</strong> steht eine <strong>Testphase</strong> g
 <li>Ergebnis: Systeme z. T. nicht nutzbar; z. T. technisch korrekt, aber sinnlos; <br>z. T. vor der Abnahme schon veraltet</li>
 <li>Projekt umgebaut, neu verhandelt; als “teilweise erfolgreich” deklariert</li>
 </ul>
-<div class="fragment">
 <h3 id="gründe-1">Gründe</h3>
 <ul>
 <li>Starre Anforderungen: tausende Seiten, während sich IT-Landschaft schnell veränderte (Smartphones, Cloud, Cyber-Bedrohungen)</li>
@@ -1288,7 +1297,6 @@ Jeder <strong>Entwicklungsphase</strong> steht eine <strong>Testphase</strong> g
 <li>Dokumentationslast: “Papier statt Produkt”</li>
 <li>Geringe Flexibilität; V-Modell schwierig bei riesigen Projekten</li>
 </ul>
-</div>
 </div>
 <aside class="notes">
 <p>Veränderte IT-Landschaft: Sicherheitsstandards, Hardware-Generationen, Kommunikationswege</p>
@@ -1306,15 +1314,17 @@ display:block!important;
 </section>
 <section id="v-modell-nachteile" class="slide level2">
 <h2>V-Modell: Nachteile</h2>
+<div>
 <ul>
-<li class="fragment">Hoher Aufwand für Dokumentation</li>
-<li class="fragment">Hohe Abhängigkeit von Testaktivitäten</li>
-<li class="fragment">Geringe Flexibilität durch fest vorgegebene Phasen</li>
-<li class="fragment">Annahme: Alle Anforderungen von Anfang an vollständig und korrekt erfasst<br>
+<li>Hoher Aufwand für Dokumentation</li>
+<li>Hohe Abhängigkeit von Testaktivitäten</li>
+<li>Geringe Flexibilität durch fest vorgegebene Phasen</li>
+<li>Annahme: Alle Anforderungen von Anfang an vollständig und korrekt erfasst<br>
 In der Praxis oft nicht der Fall!</li>
-<li class="fragment">Mehr Flexibilität durch wiederholte Durchläufe<br>
+<li>Mehr Flexibilität durch wiederholte Durchläufe<br>
 (“Mini-Vs”)? Enorm aufwändig</li>
 </ul>
+</div>
 </section>
 <section id="v-modell-frage" class="slide level2">
 <h2>V-Modell: Frage</h2>
@@ -1324,7 +1334,7 @@ In der Praxis oft nicht der Fall!</li>
 <strong>B</strong> Komponententest<br>
 <strong>C</strong> Integrationstest<br>
 <strong>D</strong> Systemtest</p>
-<div class="fragment">
+<div>
 <p>Richtig ist <strong>C</strong>.<br>
 Der <strong>Architektur</strong> ist der <strong>Integrationstest</strong> zugeordnet.<br>
 Arbeiten die Module zusammen?<br>
@@ -1351,7 +1361,7 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:45%;">
+</div><div class="column" style="width:45%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1367,7 +1377,7 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:29%;">
+</div><div class="column" style="width:29%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1395,10 +1405,12 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 <h2>Spiral-Modell: Grundidee</h2>
 <p>1986 von <strong>Barry Boehm</strong> beschrieben</p>
 <p>Iterativ-inkrementelles Modell</p>
+<div>
 <ul>
-<li class="fragment">Iterativ: Produkt wird in mehreren Durchläufen verbessert</li>
-<li class="fragment">Inkrementell: Produkt wird in Teilen (=Inkrementen) geliefert</li>
+<li>Iterativ: Produkt wird in mehreren Durchläufen verbessert</li>
+<li>Inkrementell: Produkt wird in Teilen (=Inkrementen) geliefert</li>
 </ul>
+</div>
 </section>
 <section id="spiral-modell-phasenbeschreibung" class="slide level2">
 <h2>Spiral-Modell: Phasenbeschreibung</h2>
@@ -1426,7 +1438,7 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment">
+</div><div class="column">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1472,11 +1484,11 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 <h2>Spiral-Modell: Vorteile</h2>
 <div style="font-size: 2.1rem">
 <ul>
-<li class="fragment">Gute Kontrolle über Kosten, Ressourcen, Qualität, <br> v. a. durch zentralen Stellenwert der <strong>Risikoanalyse</strong></li>
-<li class="fragment">Gute Abstimmung zwischen Design und technischen Anforderungen</li>
-<li class="fragment">Frühe, fortlaufende Einbindung von Auftraggebern und Anwendern</li>
-<li class="fragment">Geeignet für neuartige technische Umgebungen, <br> wenn Erfahrungswerte fehlen; <br> Projekte mit hohen <strong>technischen Risiken</strong>; unklare Anforderungen; wenn <strong>Prototypen</strong> benötigt werden</li>
-<li class="fragment">Beispiele: Autonomes Fahrassistenzsystem; <br>Satelliten-Kommunikationssoftware</li>
+<li>Gute Kontrolle über Kosten, Ressourcen, Qualität, <br> v. a. durch zentralen Stellenwert der <strong>Risikoanalyse</strong></li>
+<li>Gute Abstimmung zwischen Design und technischen Anforderungen</li>
+<li>Frühe, fortlaufende Einbindung von Auftraggebern und Anwendern</li>
+<li>Geeignet für neuartige technische Umgebungen, <br> wenn Erfahrungswerte fehlen; <br> Projekte mit hohen <strong>technischen Risiken</strong>; unklare Anforderungen; wenn <strong>Prototypen</strong> benötigt werden</li>
+<li>Beispiele: Autonomes Fahrassistenzsystem; <br>Satelliten-Kommunikationssoftware</li>
 </ul>
 </div>
 </section>
@@ -1488,7 +1500,6 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 <li>Laufzeit 1981 - 1994; Kosten &gt; 2,6 Milliarden US-Dollar</li>
 <li>Ergebnis: Abbruch; stattdessen inkrementell gesteuerte Teilprojekte</li>
 </ul>
-<div class="fragment">
 <h3 id="gründe-2">Gründe</h3>
 <ul>
 <li>Nicht als Spiralmodell konzipiert, aber z. T. so gehandhabt</li>
@@ -1496,7 +1507,6 @@ Funktioniert der Datenaustausch zwischen den Komponenten?</p>
 <li>Meilensteine ignoriert, Tests aufgeschoben</li>
 <li>Unrealistische Verfügbarkeit (&lt; 3s Ausfallzeit/Jahr); <br>Risikomanagement hätte das früh entschärfen müssen</li>
 </ul>
-</div>
 </div>
 <aside class="notes">
 <p>Meilensteine ignoriert; besser wäre: vertraglich vereinbarte Zwischenstände fixieren Tests aufgeschoben: z. B. viel zu später Belastungstest: zu wenige Displays gleichzeitig stabil betreibbar</p>
@@ -1514,13 +1524,15 @@ display:block!important;
 </section>
 <section id="spiral-modell-nachteile" class="slide level2">
 <h2>Spiral-Modell: Nachteile</h2>
+<div>
 <ul>
-<li class="fragment">Hoher Management-Aufwand</li>
-<li class="fragment">Viele Entscheidungen erforderlich -&gt; Verzögerungen</li>
-<li class="fragment">Setzt Wissen über Risikoanalyse und Risikomanagement voraus;<br>
+<li>Hoher Management-Aufwand</li>
+<li>Viele Entscheidungen erforderlich -&gt; Verzögerungen</li>
+<li>Setzt Wissen über Risikoanalyse und Risikomanagement voraus;<br>
 in der Praxis oft begrenzt!</li>
-<li class="fragment">Ungeeignet für kleinere Projekte mit geringem Risiko</li>
+<li>Ungeeignet für kleinere Projekte mit geringem Risiko</li>
 </ul>
+</div>
 </section>
 <section id="spiral-modell-problematische-darstellung-1" class="slide level2">
 <h2>Spiral-Modell: <br>Problematische Darstellung (1)</h2>
@@ -1535,7 +1547,7 @@ in der Praxis oft begrenzt!</li>
 </div>
 </div>
 </div>
-</div><div class="column fragment" style="width:20%;">
+</div><div class="column" style="width:20%;">
 <div style="font-size: 2rem">
 <ul>
 <li>Wo beginnt die Spirale?</li>
@@ -1558,7 +1570,7 @@ in der Praxis oft begrenzt!</li>
 </div>
 </div>
 </div>
-</div><div class="column fragment" style="width:35%;">
+</div><div class="column" style="width:35%;">
 <div style="font-size: 1.9rem">
 <ul>
 <li>In welcher Reihenfolge sind die Quadranten angeordnet?</li>
@@ -1591,7 +1603,7 @@ in der Praxis oft begrenzt!</li>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:30%;">
+</div><div class="column" style="width:30%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1610,7 +1622,7 @@ in der Praxis oft begrenzt!</li>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:20%;">
+</div><div class="column" style="width:20%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1629,7 +1641,7 @@ in der Praxis oft begrenzt!</li>
 </tr>
 </tbody>
 </table>
-</div><div class="column fragment" style="width:30%;">
+</div><div class="column" style="width:30%;">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1716,7 +1728,7 @@ in der Praxis oft begrenzt!</li>
 <strong>B</strong> Bei Projekten mit stabilen, klar definierten Anforderungen und regulatorischen Vorgaben<br>
 <strong>C</strong> Bei Start-up-Projekten, die keine feste Deadline und kein fixes Budget haben<br>
 <strong>D</strong> Bei Projekten mit hoher Unsicherheit und noch nicht klar definierten Zielen</p>
-<div class="fragment">
+<div>
 <p>Richtig ist <strong>B</strong>.</p>
 <p>Das Wasserfallmodell eignet sich besonders für Projekte mit <strong>stabilen Anforderungen</strong>, z. B. in <strong>regulierten Branchen</strong> (Medizintechnik, Luftfahrt). Dort müssen alle Anforderungen vorab dokumentiert und genehmigt werden. Bei häufig wechselnden Anforderungen sind agile Methoden besser geeignet.</p>
 </div>
@@ -1730,7 +1742,7 @@ in der Praxis oft begrenzt!</li>
 <strong>B</strong> Das Wasserfallmodell ist grundsätzlich schneller als agile Methoden<br>
 <strong>C</strong> Das Wasserfallmodell wird nur für kleine Projekte eingesetzt, agile nur für große<br>
 <strong>D</strong> Das Wasserfallmodell durchläuft die Phasen sequenziell und linear, während agile Methoden iterativ und inkrementell in kurzen Zyklen arbeiten</p>
-<div class="fragment">
+<div>
 <p>Richtig ist <strong>D</strong>. <em>Hohe Prüfungswahrscheinlichkeit!</em></p>
 <p>Wasserfallmodell: Phasen (Anforderungen, Entwurf, Implementierung, Test, Betrieb) werden strikt nacheinander durchlaufen. Rückschritte aufwändig. Agile Methoden arbeiten in kurzen Iterationen (z. B. Sprints), liefern regelmäßig lauffähige Software-Inkremente. Dadurch frühes Feedback und flexible Anpassungen an geänderte Anforderungen.</p>
 </div>
@@ -1739,7 +1751,7 @@ in der Praxis oft begrenzt!</li>
 <section id="frage-v-modell-vs.-wasserfallmodell" class="slide level2">
 <h2>Frage V-Modell vs. Wasserfallmodell</h2>
 <p>Worin liegt der Vorteil des V-Modells gegenüber dem Wasserfallmodell?</p>
-<div class="fragment">
+<div>
 <p>Zu jeder <strong>Entwicklungsphase</strong> wird <strong>gleichzeitig</strong> der passende <strong>Testfall</strong> definiert — Fehler werden systematischer und früher erkannt.</p>
 <p>Es ist in Behörden und regulierten Branchen verbreitet.</p>
 </div>
