@@ -77,8 +77,8 @@ callout-appearance: simple
 ## Zeitplan und Noten
 
 - 80 Unterrichtseinheiten (UE) vom 04. Januar 2027 bis 24. Juni 2027
-- **Klassenarbeit** am 22. April 2027
-- **Klassenarbeit** am 04. Juni 2027
+- **Klassenarbeit** am 27. April 2027
+- **Klassenarbeit** am 20. Mai 2027
 
 
 ## Gemeinsame Notizen: Hedgedoc

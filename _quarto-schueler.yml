@@ -5,14 +5,12 @@ website:
   title: "LF5"
   sidebar:
     style: "docked"
-    search: false
+    search: true
     contents:
       - href: index.qmd
         text: Home
-      - href: Softwareentwicklung_Vorgehensmodelle.qmd
-        text: Vorgehensmodelle in der Softwareentwicklung
-      - href: UML_Aktivitätsd-Use-Case-D.qmd
-        text: UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)
+      - href: Willkommen_Struktur.qmd
+        text: 01 Willkommen zu LF5 - Themen und Zeitplan
 
 filters:
   - remove-fragments.lua
