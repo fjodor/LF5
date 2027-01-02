@@ -7,9 +7,6 @@ format:
   revealjs:
     theme: simple
 execute:
-  # python: "C:/Users/User/AppData/Local/Python/pythoncore-3.14-64/python.exe"
-  # python: python
-  # jupyter: python3
   echo: false
   eval: true
   freeze: auto
@@ -18,13 +15,12 @@ execute:
 callout-appearance: simple
 ---
 
+## Software
+
 ::: notes
 Umsatz mit IT-Services in Deutschland (Statista)
 Umsatz mit Software in Deutschland (Statista)
 :::
-
-
-## Software
 
 :::: {style="font-size: 1.8rem"}
 
@@ -65,7 +61,7 @@ Quelle: Softwarearten_2025_Skript.pdf, aus H_Franke_2025.
 
 ## Betriebssysteme
 
-:::: {style="font-size: 2rem"}
+:::: {style="font-size: 2.1rem"}
 
 Was ist ein Betriebssystem?
 
@@ -91,7 +87,7 @@ Was ist ein Betriebssystem?
   + ermöglicht Zusammenarbeit zwischen CPU und Hardware-Komponenten sowie Peripheriegeräten, z. B. Tastatur, Maus, Drucker
 - Programmierschnittstelle bereitstellen (API)
   + bietet eine normierte Programmierschnittstelle
-  + erleichtert Entwicklern den Zugriff auf systeinterne Funktionen und Dienste
+  + erleichtert Entwicklern den Zugriff auf systeminterne Funktionen und Dienste
 
 ::::
 
@@ -101,7 +97,7 @@ Was ist ein Betriebssystem?
 :::: {.incremental style="font-size: 2rem"}
 
 - Sicherheits- und Schutzstrategien verfolgen
-  + implementiert SChutzmechanismen, um das System vor **Abstürzen** und **unautorisiertem Zugriff** zu schützen
+  + implementiert Schutzmechanismen, um das System vor **Abstürzen** und **unautorisiertem Zugriff** zu schützen
 - Koordination von Prozessen und Programmabläufen
   + Koordiniert die Ausführung von Prozessen und Prgrammabläufen, um die richtige Reihenfolge und **Ressourcenzuweisung** sicherzustellen
 - Effizientes Ressourcenmanagement
@@ -112,7 +108,7 @@ Was ist ein Betriebssystem?
 
 ## Betriebssysteme: Arten
 
-:::: {.incremental style="font-size: 1.8rem"}
+:::: {.incremental style="font-size: 1.9rem"}
 
 - **Desktop-Betriebssysteme**
   + auf die Bedürfnisse von Einzelbenutzern zugeschnitten
@@ -123,6 +119,13 @@ Was ist ein Betriebssystem?
   + speziell für die Bereitstellung von Diensten und Ressourcen in Netzwerken ausgelegt
   + bieten Funktionen zur Netzwerkverwaltung, Ressourcenpartitionierung und Sicherheit
   + Beispiele: Windows Server, Ubuntu Server, Red Hat Enterprise Linux (RHEL)
+
+::::
+
+
+## Betriebssysteme: Arten
+
+:::: {.incremental style="font-size: 1.9rem"}
 
 - **Eingebettete Betriebssysteme** (Embedded OS)
   + für spezielle Geräte und Systeme entwickelt
@@ -135,6 +138,134 @@ Was ist ein Betriebssystem?
   + werden in sicherheitskritischen Anwendungen eingesetzt
   + Beispiele: ABS-Bremssysteme bei Autos; Luft- und Raumfahrt, Medizintechnik (z. B. Herzschrittmacher)
 
+::::
+
+
+## Anwendersoftware: Standardsoftware
+
+:::: {.incremental style="font-size: 2rem"}
+
+**Definition:** vorgefertige Software, die für eine breite Palette von Anwendern entwickelt wurde und auf dem Markt frei verfügbar ist. Sie bietet **allgemeine Funktionen** und ist nicht auf eine bestimmte Branche zugeschnitten.
+
+Beispiele:
+
+- **Textverarbeitung**: Microsoft Word, LibreOffice Writer
+- **Tabellenkalkulation**: Microsoft Excel, LibreOffice Calc, Google Sheets
+- **Präsentationssoftware:** Microsoft PowerPoint, LibreOffice Impress, Google Slides, Apple Keynote
+- **Medienabspielsoftware:** VLC Media Player, Windows Media Player, iTunes
+
+::::
+
+
+## Anwendersoftware: Standardsoftware
+
+:::: {.columns style="font-size: 1.9rem"}
+::: {.column .incremental}
+
+### Vorteile
+
+ - **Geringe Kosten:** Oft günstiger, da sie für eine breite Nutzerbasis entwickelt wurde
+ - **Schnelle Verfügbarkeit:** Sofort einsatzbereit und einfach zugänglich
+ - **Große Community:** Profitieren von Erfahrungen und Support einer breiten Nutzerbasis
+ - **Regelmäßige Updates:** Entwickler liefern kontinuierlich Updates und Fehlerbereinigungen
+
+:::
+
+::: {.column .incremental}
+
+### Nachteile
+
+- **Mangelnde Individualität:** Kein Alleinstellungsmerkmal, da von vielen genutzt
+- **Unnötige Funktionen:** Enthält oft Features, die nicht benötigt werden
+- **Begrenzte Anpassbarkeit:** Schwieriger, spezielle Anforderungen zu erfüllen
+- **Branchenspezifische Einschränkungen:** Eventuell nicht ideal für spezielle Branchenbedürfnisse
+
+:::
+::::
+
+
+## Anwendersoftware: Branchensoftware
+
+:::: {.incremental style="font-size: 2rem"}
+
+**Definition:** Branchensoftware ist auf die **speziellen Anforderunge** einer bestimmten Branche oder eines Marktsegments zugeschnitten und bietet Lösungen für **branchenspezifische Aufgaben**.
+
+Beispiele:
+
+- Elektronische Patientenakte-Software für das Gesundheitswesen
+- CAD-Software (Computer-Aided Design) für Ingenieurwesen und Architektur
+- Produktionssteuerungssoftware für Fertigungsunternehmen
+- Buchhaltungssoftware für Steuerberatungskanzleien
+
+::::
+
+
+## Anwendersoftware: Branchensoftware
+
+:::: {.columns style="font-size: 1.9rem"}
+::: {.column .incremental}
+
+### Vorteile
+
+- **Branchenspezifisch:** Maßgeschneiderte Lösungen für die Anforderungen einer Branche
+- **Wettbewerbsvorteil:** Optimierung der Prozesse durch speziell angepasste Funktionen
+- **Spezialisiertes Know-how:** Entwickelt mit tiefem Branchenwissen
+- **Effizienzsteigerung:** Fokus auf relevante Funktionen, weniger unnötige Features 
+
+:::
+::: {.column .incremental}
+
+### Nachteile
+
+- **Hohe Kosten:** Meist teurer als Standardlösungen
+- **Geringe Flexibilität:** Nicht geeignet für Aufgaben außerhalb der Branche
+- **Abhängigkeit:** Bindung an spezifische Anbieter oder Produkte
+- **Interoperabilitätsprobleme:** Kann Schwierigkeiten mit anderen Systemen verursachen
+
+:::
+::::
+
+
+## Anwendersoftware: Individualsoftware
+
+:::: {.incremental style="font-size: 2rem"}
+
+**Definition:** Individualsoftware ist **maßgeschneiderte Software**, die speziell für die **individuellen Anforderungen** eines Kundes entwickelt wird. Sie ist **einzigartig** und auf den jeweiligen Geschäftsprozess oder das spezielle Problem zugeschnitten.
+
+Beispiele:
+
+- CRM-Software *(Customer Relationship Management)*, die nach den speziellen Bedürfnissen eines Unternehmens entwickelt wurde
+- Buchungssystem für eine Fluggesellschaft mit maßgeschneiderten Funktionen
+- Bestandsverwaltungssoftware für ein Lagerhaus mit individuellen Anpassungen
+- Online-Shops mit einzigartigen E-Commerce-Funktionen
+
+::::
+
+
+## Anwendersoftware: Individualsoftware
+
+:::: {.columns style="font-size: 2rem"}
+::: {.column .incremental}
+
+### Vorteile
+
+- **Maßgeschneidert:** Perfekt abgestimmt auf die individuellen Bedürfnisse eines Unternehmens
+- **Flexibel:** Einfache Anpassung und Erweiterung möglich
+- **Wettbewerbsvorteil:** Einzigartige Funktionen bieten Vorteile gegenüber Mitbewerbern
+- **Unabhängigkeit:** Keine Abhängigkeit von externen Anbietern
+
+:::
+
+::: {.column .incremental}
+
+### Nachteile
+
+- **Hohe Kosten:** Hohe Entwicklung- und Wartungskosten
+- **Zeitaufwändig:** Lange Entwicklungszeit bis zur Einsatzbereitschaft
+- **Fehleranfälligkeit:** Erhöhte Wahrscheinlichkeit für Fehler durch individuelle Entwicklung
+- **IT-Ressourcen:** Benötigt spezialisiertes Personal für Entwicklung und Wartung
+
+:::
 ::::
 
 
