@@ -18,9 +18,124 @@ execute:
 callout-appearance: simple
 ---
 
-## bla
+::: notes
+Umsatz mit IT-Services in Deutschland (Statista)
+Umsatz mit Software in Deutschland (Statista)
+:::
 
 
+## Software
+
+:::: {style="font-size: 1.8rem"}
+
+**Definition** nach ISO/IEC/IEEE 12207 & 15288: Gesamtheit oder ein Teil der Programme, Verfahren, Regeln und der zugehörigen Dokumentation eines Informationsverarbeitungssystems.
+
+**Systemsoftware**
+
+::: fragment
+
+Unterstützt und ermöglicht das Ausführen von Anwendungssoftware.  
+Beispiele: [Betriebssysteme, Treiber]{.fragment}
+
+:::
+
+**Unterstützungssoftware**
+
+::: fragment
+
+Programme, die bei der Entwicklung helfen oder nicht anwendungsspezifische Leistungen erbringen.  
+Beispiele: [Compiler, Debugger, Editoren]{.fragment}
+
+:::
+
+**Anwendersoftware**
+
+::: fragment
+
+Umfasst alle Programme, die betriebswirtschaftliche, wissenschaftliche, technische oder branchenbezogene Anwendungen unterstützen.  
+Beispiele: [Lern- und Unterhaltungssoftware, Buchhaltungsprogramme usw.]{.fragment}
+
+:::
+::::
+
+::: notes
+Quelle: Softwarearten_2025_Skript.pdf, aus H_Franke_2025.
+:::
+
+
+## Betriebssysteme
+
+:::: {style="font-size: 2rem"}
+
+Was ist ein Betriebssystem?
+
+::: incremental
+
+- Grundlegende Software, die auf Computern und Geräten läuft
+- **Schnittstelle** zwischen **Hardware** und **Anwendungsprogrammen**
+- Verwaltet Ressourcen wie Speicher, Prozessorzeit und Peripheriegeräte
+- Bietet **Dienste** für Anwendungssoftware, z. B. Dateiverwaltung, Netzwerkkommunikation und Sicherheitsfunktionen
+
+:::
+::::
+
+
+## Betriebssysteme: Funktionen (1)
+
+:::: {.incremental style="font-size: 2rem"}
+
+- Benutzerschnittstellen bereitstellen
+  + Kommandozeilen-Interface (CLI) / Shell
+  + Graphische Benutzeroberfläche (GUI) / Desktop
+- Hardware- und Peripheriekommunikation gewährleisten
+  + ermöglicht Zusammenarbeit zwischen CPU und Hardware-Komponenten sowie Peripheriegeräten, z. B. Tastatur, Maus, Drucker
+- Programmierschnittstelle bereitstellen (API)
+  + bietet eine normierte Programmierschnittstelle
+  + erleichtert Entwicklern den Zugriff auf systeinterne Funktionen und Dienste
+
+::::
+
+
+## Betriebssysteme: Funktionen (2)
+
+:::: {.incremental style="font-size: 2rem"}
+
+- Sicherheits- und Schutzstrategien verfolgen
+  + implementiert SChutzmechanismen, um das System vor **Abstürzen** und **unautorisiertem Zugriff** zu schützen
+- Koordination von Prozessen und Programmabläufen
+  + Koordiniert die Ausführung von Prozessen und Prgrammabläufen, um die richtige Reihenfolge und **Ressourcenzuweisung** sicherzustellen
+- Effizientes Ressourcenmanagement
+  + verwaltet Ressourcen wie Prozessorkerne, Arbeitsspeicher, Hintergrundspeicher, Geräte und Rechenzeit, um eine effiziente Ressourcennutzung sicherzustellen
+
+::::
+
+
+## Betriebssysteme: Arten
+
+:::: {.incremental style="font-size: 1.8rem"}
+
+- **Desktop-Betriebssysteme**
+  + auf die Bedürfnisse von Einzelbenutzern zugeschnitten
+  + bieten eine Benutzeroberfläche zur Interaktion mit dem Computer
+  + Beispiele: Windows 11, macOS, Linux-Distributionen (Ubuntu, Fedora)
+
+- **Server-Betriebssysteme**
+  + speziell für die Bereitstellung von Diensten und Ressourcen in Netzwerken ausgelegt
+  + bieten Funktionen zur Netzwerkverwaltung, Ressourcenpartitionierung und Sicherheit
+  + Beispiele: Windows Server, Ubuntu Server, Red Hat Enterprise Linux (RHEL)
+
+- **Eingebettete Betriebssysteme** (Embedded OS)
+  + für spezielle Geräte und Systeme entwickelt
+  + optimiert für geringe Ressourcenanforderungen und Echtzeitanforderungen
+  + Beispiele: RTOS (Real-Time Operating System), VxWorks
+  + Android gilt als mobiles OS, kann aber auch als eingebettetes OS eingesetzt werden
+
+- **Echtzeit-Betriebssysteme**
+  + gewährleisten deterministische Reaktionszeiten auf Echtzeit-Ereignisse
+  + werden in sicherheitskritischen Anwendungen eingesetzt
+  + Beispiele: ABS-Bremssysteme bei Autos; Luft- und Raumfahrt, Medizintechnik (z. B. Herzschrittmacher)
+
+::::
 
 
 ## <!-- -->
