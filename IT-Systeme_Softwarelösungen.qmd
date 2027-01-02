@@ -1,0 +1,36 @@
+---
+title: "IT-Systeme und Softwarelösungen"
+title-slide-attributes:
+  data-background-color: "#D7E6F4"
+subtitle: "bewerten und auswählen"
+format:
+  revealjs:
+    theme: simple
+execute:
+  # python: "C:/Users/User/AppData/Local/Python/pythoncore-3.14-64/python.exe"
+  # python: python
+  # jupyter: python3
+  echo: false
+  eval: true
+  freeze: auto
+  warning: false
+  message: false
+callout-appearance: simple
+---
+
+## bla
+
+
+
+
+## <!-- -->
+
+![](libs/_Images/coffee.jpg){fig-align="center" width="50%"}
+
+::: {style="text-align: center; font-size: 1rem;"}
+[©torange.biz](https://torange.biz/cup-coffee-30851) CC-BY 4.0
+:::
+
+::: {style="color: green; text-align: center; font-size: 2.8rem"}
+**Viel Erfolg!**
+:::

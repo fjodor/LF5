@@ -9,10 +9,12 @@ website:
     contents:
       - href: index.qmd
         text: Home
+      - href: IT-Systeme_Softwarelösungen.qmd
+        text: 01 IT-Systeme und Softwarelösungen
       - href: Softwareentwicklung_Vorgehensmodelle.qmd
-        text: Vorgehensmodelle in der Softwareentwicklung
+        text: 02a Vorgehensmodelle in der Softwareentwicklung
       - href: UML_Aktivitätsd-Use-Case-D.qmd
-        text: UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)
+        text: 03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)
 
 format:
   revealjs:
