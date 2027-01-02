@@ -1,19 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fjodor.github.io/LF5/UML_Aktivitätsd-Use-Case-D.html</loc>
-    <lastmod>2026-07-15T09:22:08.120Z</lastmod>
+    <loc>https://fjodor.github.io/LF5/Willkommen_Struktur.html</loc>
+    <lastmod>2027-01-02T19:50:07.151Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fjodor.github.io/LF5/Softwareprojekte_planen.html</loc>
+    <lastmod>2027-01-02T14:46:26.557Z</lastmod>
   </url>
   <url>
     <loc>https://fjodor.github.io/LF5/Readme.html</loc>
-    <lastmod>2026-07-16T13:44:11.779Z</lastmod>
+    <lastmod>2027-01-02T19:34:12.897Z</lastmod>
   </url>
   <url>
     <loc>https://fjodor.github.io/LF5/index.html</loc>
     <lastmod>2026-07-16T13:42:42.077Z</lastmod>
   </url>
   <url>
+    <loc>https://fjodor.github.io/LF5/Algorithmen_Programmierung.html</loc>
+    <lastmod>2027-01-02T14:47:46.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fjodor.github.io/LF5/IT-Systeme_Softwarelösungen.html</loc>
+    <lastmod>2027-01-02T19:05:53.072Z</lastmod>
+  </url>
+  <url>
     <loc>https://fjodor.github.io/LF5/Softwareentwicklung_Vorgehensmodelle.html</loc>
-    <lastmod>2026-07-16T13:06:57.850Z</lastmod>
+    <lastmod>2026-12-21T18:08:57.210Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fjodor.github.io/LF5/UML_Aktivitätsd-Use-Case-D.html</loc>
+    <lastmod>2026-12-21T18:05:30.847Z</lastmod>
   </url>
 </urlset>

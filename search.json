@@ -1,283 +1,87 @@
 [
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lokaler-computer-experte",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lokaler-computer-experte",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lokaler Computer-Experte …",
-    "text": "Lokaler Computer-Experte …\n\n\n\n\n\n\n\n\n\n\n\n\n\nKein echtes UML!\n\nQuelle: xkcd.com/627/",
+    "objectID": "Willkommen_Struktur.html#willkommen-in-lf5",
+    "href": "Willkommen_Struktur.html#willkommen-in-lf5",
+    "title": "Willkommen in LF5!",
+    "section": "Willkommen in LF5!",
+    "text": "Willkommen in LF5!\n\n\n\n\nSoftware zur Verwaltung von Daten anpassen\n\nQuelle: PunHub / Facebook / Reddit",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#uml-diagramm-übersicht",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#uml-diagramm-übersicht",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "UML Diagramm-Übersicht",
-    "text": "UML Diagramm-Übersicht\n\nQuelle: esb-dev.github.io",
+    "objectID": "Willkommen_Struktur.html#willkommen-in-lf5-1",
+    "href": "Willkommen_Struktur.html#willkommen-in-lf5-1",
+    "title": "Willkommen in LF5!",
+    "section": "Willkommen in LF5!",
+    "text": "Willkommen in LF5!\n\n\n\n\nSoftware zur Verwaltung von Daten anpassen\n\nQuelle: https://xkcd.com/1179/",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#ein-echtes-aktivitätsdiagramm",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#ein-echtes-aktivitätsdiagramm",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Ein “echtes” Aktivitätsdiagramm",
-    "text": "Ein “echtes” Aktivitätsdiagramm\n\n\n\n\n\n\n\n\n\n\n\n\n\nbildet die von einem System ausgeführten Aktivitäten ab\nzählt zu den Verhaltensdiagrammen in der UML\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStartknoten\nAktion\nKonnektor\nEndknoten",
+    "objectID": "Willkommen_Struktur.html#willkommen-in-lf5-2",
+    "href": "Willkommen_Struktur.html#willkommen-in-lf5-2",
+    "title": "Willkommen in LF5!",
+    "section": "Willkommen in LF5!",
+    "text": "Willkommen in LF5!\nSoftware zur Verwaltung von Daten anpassen\nThemenübersicht\n\n\nIT-Systeme und Softwarelösungen bewerten und auswählen\nSoftwareprojekte planen und Anforderungen analysieren\nAlgorithmen, Programmierung und Modellierung\nBenutzeroberflächen und Softwarequalität\nDaten und rechtliche Rahmenbedingungen",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Bibliothek",
-    "text": "Aufgabe: Bibliothek\n\nStellen Sie sich vor, Sie besuchen die Bibliothek, um ein Buch auszuleihen.\nErstellen Sie ein Aktivitätsdiagramm, das den gesamten Ablauf Ihres Besuchs in der Bibliothek beschreibt.\n\nSie betreten die Bibliothek.\nSie gehen zur Buchabteilung und suchen ein Buch.\nSie prüfen, ob das Buch ausleihbar ist.\nSie verlassen die Bibliothek.\n\nErstellen Sie das Aktivitäts-Diagramm mit draw.io. Speichern Sie es so, dass Sie es in der Folge weiter nutzen und verändern können.",
+    "objectID": "Willkommen_Struktur.html#zeitplan-und-noten",
+    "href": "Willkommen_Struktur.html#zeitplan-und-noten",
+    "title": "Willkommen in LF5!",
+    "section": "Zeitplan und Noten",
+    "text": "Zeitplan und Noten\n\n80 Unterrichtseinheiten (UE) vom 04. Januar 2027 bis 24. Juni 2027\nKlassenarbeit am 27. April 2027\nKlassenarbeit am 20. Mai 2027",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Bibliothek",
-    "text": "Lösung: Bibliothek",
+    "objectID": "Willkommen_Struktur.html#gemeinsame-notizen-hedgedoc",
+    "href": "Willkommen_Struktur.html#gemeinsame-notizen-hedgedoc",
+    "title": "Willkommen in LF5!",
+    "section": "Gemeinsame Notizen: Hedgedoc",
+    "text": "Gemeinsame Notizen: Hedgedoc\nIn Hedgedoc können wir gemeinsame Notizen zum Unterricht erstellen:\nhttps://hedgedoc.c3d2.de/FI26_LF5",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-verzweigung",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-verzweigung",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aktivitätsdiagramm: Verzweigung",
-    "text": "Aktivitätsdiagramm: Verzweigung",
+    "objectID": "Willkommen_Struktur.html#sus-vorträge",
+    "href": "Willkommen_Struktur.html#sus-vorträge",
+    "title": "Willkommen in LF5!",
+    "section": "SuS Vorträge",
+    "text": "SuS Vorträge\nVorgaben\n\nca. 10 Minuten; mit Präsentation\nTeamarbeit zu zweit möglich: dann tragen beide je einen Teil vor\n\nThemen\n\n\nDatum\n\nDatum",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-verzweigung",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-verzweigung",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Bibliothek, Verzweigung",
-    "text": "Aufgabe: Bibliothek, Verzweigung\n\nSie besuchen die Bibliothek, um ein Buch auszuleihen.\nErstellen Sie ein Aktivitätsdiagramm mit Verzweigung.\n\nSie betreten die Bibliothek.\nSie suchen und finden ein Buch.\nSie prüfen, ob es ausleihbar ist.\nWenn ja (Buch ausleihbar):\n\nSie gehen zur Ausleihtheke.\nSie leihen das Buch aus.\nSie verlassen die Bibliothek.\n\nWenn nein (Buch nicht ausleihbar):\n\nPrüfen, ob Sie noch ein anderes Buch suchen\nFalls ja:\n\nBuch suchen\n\nFalls nein:\n\nSie verlassen die Bibliothek.",
+    "objectID": "Willkommen_Struktur.html#section",
+    "href": "Willkommen_Struktur.html#section",
+    "title": "Willkommen in LF5!",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
     "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+      "01 Willkommen zu LF5 - Themen und Zeitplan"
     ]
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-verzweigung",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-verzweigung",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Bibliothek, Verzweigung",
-    "text": "Lösung: Bibliothek, Verzweigung",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
+    "objectID": "Softwareprojekte_planen.html#bla",
+    "href": "Softwareprojekte_planen.html#bla",
+    "title": "Softwareprojekte planen",
+    "section": "bla",
+    "text": "bla"
   },
   {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-parallel",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-parallel",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Bibliothek, parallel",
-    "text": "Aufgabe: Bibliothek, parallel\n\n\nWie zuletzt\nSie besuchen die Bibliothek, um ein Buch auszuleihen.\n\nSie betreten die Bibliothek.\nSie suchen und finden ein Buch.\nSie prüfen, ob es ausleihbar ist.\nWenn ja (Buch ausleihbar):\n\nSie gehen zur Ausleihtheke.\nSie leihen das Buch aus.\nSie verlassen die Bibliothek.\n\nWenn nein (Buch nicht ausleihbar):\n\nPrüfen, ob Sie noch ein anderes Buch suchen\nFalls ja:\n\nBuch suchen\n\nFalls nein:\n\nSie verlassen die Bibliothek.\n\n\n\n\nNeu\nNach der Ausleihe laufen vor dem Verlassen der Bibo zwei Prozesse parallel:\n\nBibliotheksdatenbank muss das ausgeliehene Buch registrieren\nArbeitskraft am Schalter stellt Ausleihbeleg aus.",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-parallel",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-parallel",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Bibliothek, parallel",
-    "text": "Lösung: Bibliothek, parallel",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-mit-swimlanes",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-mit-swimlanes",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Bibliothek mit Swimlanes",
-    "text": "Aufgabe: Bibliothek mit Swimlanes\n\nDiagramm wie bisher, mit parallelen Prozessen vor dem Verlassen der Bibliothek.\nNeu: Kennzeichnen Sie die Verantwortlichkeiten anhand von Swimlanes.",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-mit-swimlanes",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-mit-swimlanes",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Bibliothek mit Swimlanes",
-    "text": "Lösung: Bibliothek mit Swimlanes",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-übersicht",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-übersicht",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aktivitätsdiagramm: Übersicht",
-    "text": "Aktivitätsdiagramm: Übersicht",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramme",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramme",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Anwendungsfalldiagramme",
-    "text": "Anwendungsfalldiagramme\nWas ist ein Anwendungsfall?\n\nVerhalten, das ein modelliertes System nach außen anbietet\nPerspektive: Nutzer\n\n\nWas ist ein Anwendungsfall-Diagramm (Use-Case-Diagramm)?\n\nZeigt das externe Verhalten eines Systems aus Sicht der Nutzer\nBeantwortet die Frage:\nWas soll mein geplantes System eigentlich leisten?",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Anwendungsfalldiagramm: Yachthafen",
-    "text": "Anwendungsfalldiagramm: Yachthafen\n\n\nLiegeplatzverwaltung\n\nProjekt: Softwarekomponente für Vermietung von Liegeplätzen\nTeil des Yachthafen-Managements\n\nAnforderungen:\n\n\nKunden können Liegeplatz mieten und kündigen\nKunden können sich im Yachthafen mit Yacht an- und abmelden\nMitarbeiter können einzelne Liegeplätze für Wartung sperren\nNutzer des Programms können aktuelle Liegeplatzbelegung ansehen\n\n\nProjektteam:\n\nobjektorientierte Entwicklung\nUML zur Planung\n\n\n\n\n\n\n\n\n\n\n\nQuelle: PaterMcFly, Wikimedia Commons\n\nNächster Schritt in Softwareentwicklung?\nWie können sich Entwickler einen Überblick über alle Anwendungsfälle verschaffen?",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen-1",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen-1",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Anwendungsfalldiagramm: Yachthafen",
-    "text": "Anwendungsfalldiagramm: Yachthafen",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-grundelemente",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-grundelemente",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Use-Case-Diagramm: Grundelemente",
-    "text": "Use-Case-Diagramm: Grundelemente",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-generalisierung",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-generalisierung",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Use-Case-Diagramm: Generalisierung",
-    "text": "Use-Case-Diagramm: Generalisierung\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGeneralisierung / Spezialisierung\n\nzeigt Beziehung zwischen allgemeinem und spezialisiertem Element\nkann sowohl zwischen Anwendungsfällen als auch zwischen Akteuren dargestellt werden\nPfeilrichtung beachten:  Vom speziellen zum generellen Element!",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-bibliothek",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-bibliothek",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Use-Case-D. Bibliothek",
-    "text": "Aufgabe: Use-Case-D. Bibliothek\n\nBibliothek möchte neues System einführen zur Automatisierung:\n\nAusleihe von Büchern\nBenutzerverwaltung\nBücherverwaltung\n\nAufgabe: Use-Case-Diagramm\nAnforderungen\n\nBenutzer kann Bücher ausleihen, Bücher zurückgeben und seinen Kontostand für ausgeliehene Bücher überprüfen\nPremium-Benutzer kann zusätzlich Bücher vorbestellen\nBibliothekar kann neue Benutzer registrieren, Bücher hinzufügen und Bücher entfernen\nChef-Bibliothekar kann zusätzlich Berichte über die Ausleihe erstellen und die Verwaltung der Bibliothek übernehmen",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-bibliothek",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-bibliothek",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Use-Case-D. Bibliothek",
-    "text": "Lösung: Use-Case-D. Bibliothek",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-include",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-include",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Use-Case-D.: <<include>>",
-    "text": "Use-Case-D.: &lt;&lt;include&gt;&gt;\n\n\nEin Anwendungsfall führt immer einen anderen mit aus\nPflicht-Einbindung\nincludierter Use Case ist wiederverwendbar\nPfeilrichtung: vom Basis-Use-Case zum inkludierten Use-Case",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-include",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-include",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Use-Case-D., include",
-    "text": "Aufgabe: Use-Case-D., include\nBibliothek, wie zuletzt\nNeue Beziehungen\n\nAusleihen von Büchern enthält immer Berechtigungs-Prüfung\nRegistrieren eines Benutzers: immer Bestätigungs-Email\n\nUse-Case-Diagramm zeichnen.",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-include",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-include",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Use-Case-D., include",
-    "text": "Lösung: Use-Case-D., include",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-extend",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-extend",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Use-Case-D.: <<extend>>",
-    "text": "Use-Case-D.: &lt;&lt;extend&gt;&gt;\n\n\n\n\n\n\n\n\n\n\n\nEin Anwendungsfall führt optional einen anderen mit aus\nErweiterung unter bestimmten Bedingungen\nAchtung: Pfeilrichtung vom erweiternden Anwendungsfall zum Basis-Use-Case\nAnders als bei &lt;&lt;include&gt;&gt;!!\nB ist Basis-Use-Case, A ist extended use case",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-extend",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-extend",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Aufgabe: Use-Case-D., extend",
-    "text": "Aufgabe: Use-Case-D., extend\nBibliothek, wie zuletzt, mit include\nNeue Sonderfälle\n\nBücher zurückgeben: manchmal müssen Gebühren erhoben werden\n-&gt; erweitert den Use Case “Bücher zurückgeben”\nWenn Bibliothekar ein Buch hinzufügt:  manchmal müssen Buchinformationen validiert werden,  wenn sie unvollständig sind\n\nAufgabe: Use-Case-Diagramm mit zwei Conditions",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-extend",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-extend",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Lösung: Use-Case-D., extend",
-    "text": "Lösung: Use-Case-D., extend",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-so-klappts",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-so-klappts",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Use-Case-Diagramm: So klappt’s",
-    "text": "Use-Case-Diagramm: So klappt’s\n\n\nInclude (zwingende Folge) und extend (optionale Folge) gut unterscheiden\nPfeilrichtungen beachten:\n\nGeneralisierung / Spezialisierung: Vom speziellen zum generellen Element\nBeispiel: vom Premium-Benutzer zum Benutzer\n&lt;&lt;include&gt;&gt;: vom Basis-Use-Case zum inkludierten Use-Case\nBeispiel: von Bücher ausleihen zu Berechtigung prüfen\n&lt;&lt;extend&gt;&gt;: vom erweiternden Anwendungsfall zum Basis-Use-Case\nBeispiel: von Gebühren erheben zu Bücher zurückgeben\n\nUse-Case-Diagramm ist statisch\nNicht für Abläufe verwenden!",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
-  },
-  {
-    "objectID": "UML_Aktivitätsd-Use-Case-D.html#vielen-dank",
-    "href": "UML_Aktivitätsd-Use-Case-D.html#vielen-dank",
-    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
-    "section": "Vielen Dank!",
-    "text": "Vielen Dank!\n\n\n\n\n\n\n\n\n\n\nViel Erfolg mit UML!",
-    "crumbs": [
-      "UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
-    ]
+    "objectID": "Softwareprojekte_planen.html#section",
+    "href": "Softwareprojekte_planen.html#section",
+    "title": "Softwareprojekte planen",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
   },
   {
     "objectID": "index.html",
@@ -290,13 +94,157 @@
     ]
   },
   {
+    "objectID": "Algorithmen_Programmierung.html#bla",
+    "href": "Algorithmen_Programmierung.html#bla",
+    "title": "Algorithmen, Programmierung und Modellierung",
+    "section": "bla",
+    "text": "bla"
+  },
+  {
+    "objectID": "Algorithmen_Programmierung.html#section",
+    "href": "Algorithmen_Programmierung.html#section",
+    "title": "Algorithmen, Programmierung und Modellierung",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!"
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#software",
+    "href": "IT-Systeme_Softwarelösungen.html#software",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Software",
+    "text": "Software\n\nUmsatz mit IT-Services in Deutschland (Statista) Umsatz mit Software in Deutschland (Statista)\n\n\nDefinition nach ISO/IEC/IEEE 12207 & 15288: Gesamtheit oder ein Teil der Programme, Verfahren, Regeln und der zugehörigen Dokumentation eines Informationsverarbeitungssystems.\nSystemsoftware\n\nUnterstützt und ermöglicht das Ausführen von Anwendungssoftware.\nBeispiele: Betriebssysteme, Treiber\n\nUnterstützungssoftware\n\nProgramme, die bei der Entwicklung helfen oder nicht anwendungsspezifische Leistungen erbringen.\nBeispiele: Compiler, Debugger, Editoren\n\nAnwendersoftware\n\nUmfasst alle Programme, die betriebswirtschaftliche, wissenschaftliche, technische oder branchenbezogene Anwendungen unterstützen.\nBeispiele: Lern- und Unterhaltungssoftware, Buchhaltungsprogramme usw.\n\n\n\nQuelle: Softwarearten_2025_Skript.pdf, aus H_Franke_2025.",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#betriebssysteme",
+    "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Betriebssysteme",
+    "text": "Betriebssysteme\n\nWas ist ein Betriebssystem?\n\nGrundlegende Software, die auf Computern und Geräten läuft\nSchnittstelle zwischen Hardware und Anwendungsprogrammen\nVerwaltet Ressourcen wie Speicher, Prozessorzeit und Peripheriegeräte\nBietet Dienste für Anwendungssoftware, z. B. Dateiverwaltung, Netzwerkkommunikation und Sicherheitsfunktionen",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#betriebssysteme-funktionen-1",
+    "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme-funktionen-1",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Betriebssysteme: Funktionen (1)",
+    "text": "Betriebssysteme: Funktionen (1)\n\n\nBenutzerschnittstellen bereitstellen\n\nKommandozeilen-Interface (CLI) / Shell\nGraphische Benutzeroberfläche (GUI) / Desktop\n\nHardware- und Peripheriekommunikation gewährleisten\n\nermöglicht Zusammenarbeit zwischen CPU und Hardware-Komponenten sowie Peripheriegeräten, z. B. Tastatur, Maus, Drucker\n\nProgrammierschnittstelle bereitstellen (API)\n\nbietet eine normierte Programmierschnittstelle\nerleichtert Entwicklern den Zugriff auf systeminterne Funktionen und Dienste",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#betriebssysteme-funktionen-2",
+    "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme-funktionen-2",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Betriebssysteme: Funktionen (2)",
+    "text": "Betriebssysteme: Funktionen (2)\n\n\nSicherheits- und Schutzstrategien verfolgen\n\nimplementiert Schutzmechanismen, um das System vor Abstürzen und unautorisiertem Zugriff zu schützen\n\nKoordination von Prozessen und Programmabläufen\n\nKoordiniert die Ausführung von Prozessen und Prgrammabläufen, um die richtige Reihenfolge und Ressourcenzuweisung sicherzustellen\n\nEffizientes Ressourcenmanagement\n\nverwaltet Ressourcen wie Prozessorkerne, Arbeitsspeicher, Hintergrundspeicher, Geräte und Rechenzeit, um eine effiziente Ressourcennutzung sicherzustellen",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#betriebssysteme-arten",
+    "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme-arten",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Betriebssysteme: Arten",
+    "text": "Betriebssysteme: Arten\n\n\nDesktop-Betriebssysteme\n\nauf die Bedürfnisse von Einzelbenutzern zugeschnitten\nbieten eine Benutzeroberfläche zur Interaktion mit dem Computer\nBeispiele: Windows 11, macOS, Linux-Distributionen (Ubuntu, Fedora)\n\nServer-Betriebssysteme\n\nspeziell für die Bereitstellung von Diensten und Ressourcen in Netzwerken ausgelegt\nbieten Funktionen zur Netzwerkverwaltung, Ressourcenpartitionierung und Sicherheit\nBeispiele: Windows Server, Ubuntu Server, Red Hat Enterprise Linux (RHEL)",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#betriebssysteme-arten-1",
+    "href": "IT-Systeme_Softwarelösungen.html#betriebssysteme-arten-1",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Betriebssysteme: Arten",
+    "text": "Betriebssysteme: Arten\n\n\nEingebettete Betriebssysteme (Embedded OS)\n\nfür spezielle Geräte und Systeme entwickelt\noptimiert für geringe Ressourcenanforderungen und Echtzeitanforderungen\nBeispiele: RTOS (Real-Time Operating System), VxWorks\nAndroid gilt als mobiles OS, kann aber auch als eingebettetes OS eingesetzt werden\n\nEchtzeit-Betriebssysteme\n\ngewährleisten deterministische Reaktionszeiten auf Echtzeit-Ereignisse\nwerden in sicherheitskritischen Anwendungen eingesetzt\nBeispiele: ABS-Bremssysteme bei Autos; Luft- und Raumfahrt, Medizintechnik (z. B. Herzschrittmacher)",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-standardsoftware",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-standardsoftware",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Standardsoftware",
+    "text": "Anwendersoftware: Standardsoftware\n\nDefinition: vorgefertige Software, die für eine breite Palette von Anwendern entwickelt wurde und auf dem Markt frei verfügbar ist. Sie bietet allgemeine Funktionen und ist nicht auf eine bestimmte Branche zugeschnitten.\nBeispiele:\n\nTextverarbeitung: Microsoft Word, LibreOffice Writer\nTabellenkalkulation: Microsoft Excel, LibreOffice Calc, Google Sheets\nPräsentationssoftware: Microsoft PowerPoint, LibreOffice Impress, Google Slides, Apple Keynote\nMedienabspielsoftware: VLC Media Player, Windows Media Player, iTunes",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-standardsoftware-1",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-standardsoftware-1",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Standardsoftware",
+    "text": "Anwendersoftware: Standardsoftware\n\n\nVorteile\n\nGeringe Kosten: Oft günstiger, da sie für eine breite Nutzerbasis entwickelt wurde\nSchnelle Verfügbarkeit: Sofort einsatzbereit und einfach zugänglich\nGroße Community: Profitieren von Erfahrungen und Support einer breiten Nutzerbasis\nRegelmäßige Updates: Entwickler liefern kontinuierlich Updates und Fehlerbereinigungen\n\n\nNachteile\n\nMangelnde Individualität: Kein Alleinstellungsmerkmal, da von vielen genutzt\nUnnötige Funktionen: Enthält oft Features, die nicht benötigt werden\nBegrenzte Anpassbarkeit: Schwieriger, spezielle Anforderungen zu erfüllen\nBranchenspezifische Einschränkungen: Eventuell nicht ideal für spezielle Branchenbedürfnisse",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-branchensoftware",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-branchensoftware",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Branchensoftware",
+    "text": "Anwendersoftware: Branchensoftware\n\nDefinition: Branchensoftware ist auf die speziellen Anforderunge einer bestimmten Branche oder eines Marktsegments zugeschnitten und bietet Lösungen für branchenspezifische Aufgaben.\nBeispiele:\n\nElektronische Patientenakte-Software für das Gesundheitswesen\nCAD-Software (Computer-Aided Design) für Ingenieurwesen und Architektur\nProduktionssteuerungssoftware für Fertigungsunternehmen\nBuchhaltungssoftware für Steuerberatungskanzleien",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-branchensoftware-1",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-branchensoftware-1",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Branchensoftware",
+    "text": "Anwendersoftware: Branchensoftware\n\n\nVorteile\n\nBranchenspezifisch: Maßgeschneiderte Lösungen für die Anforderungen einer Branche\nWettbewerbsvorteil: Optimierung der Prozesse durch speziell angepasste Funktionen\nSpezialisiertes Know-how: Entwickelt mit tiefem Branchenwissen\nEffizienzsteigerung: Fokus auf relevante Funktionen, weniger unnötige Features\n\n\nNachteile\n\nHohe Kosten: Meist teurer als Standardlösungen\nGeringe Flexibilität: Nicht geeignet für Aufgaben außerhalb der Branche\nAbhängigkeit: Bindung an spezifische Anbieter oder Produkte\nInteroperabilitätsprobleme: Kann Schwierigkeiten mit anderen Systemen verursachen",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-individualsoftware",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-individualsoftware",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Individualsoftware",
+    "text": "Anwendersoftware: Individualsoftware\n\nDefinition: Individualsoftware ist maßgeschneiderte Software, die speziell für die individuellen Anforderungen eines Kundes entwickelt wird. Sie ist einzigartig und auf den jeweiligen Geschäftsprozess oder das spezielle Problem zugeschnitten.\nBeispiele:\n\nCRM-Software (Customer Relationship Management), die nach den speziellen Bedürfnissen eines Unternehmens entwickelt wurde\nBuchungssystem für eine Fluggesellschaft mit maßgeschneiderten Funktionen\nBestandsverwaltungssoftware für ein Lagerhaus mit individuellen Anpassungen\nOnline-Shops mit einzigartigen E-Commerce-Funktionen",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#anwendersoftware-individualsoftware-1",
+    "href": "IT-Systeme_Softwarelösungen.html#anwendersoftware-individualsoftware-1",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "Anwendersoftware: Individualsoftware",
+    "text": "Anwendersoftware: Individualsoftware\n\n\nVorteile\n\nMaßgeschneidert: Perfekt abgestimmt auf die individuellen Bedürfnisse eines Unternehmens\nFlexibel: Einfache Anpassung und Erweiterung möglich\nWettbewerbsvorteil: Einzigartige Funktionen bieten Vorteile gegenüber Mitbewerbern\nUnabhängigkeit: Keine Abhängigkeit von externen Anbietern\n\n\nNachteile\n\nHohe Kosten: Hohe Entwicklung- und Wartungskosten\nZeitaufwändig: Lange Entwicklungszeit bis zur Einsatzbereitschaft\nFehleranfälligkeit: Erhöhte Wahrscheinlichkeit für Fehler durch individuelle Entwicklung\nIT-Ressourcen: Benötigt spezialisiertes Personal für Entwicklung und Wartung",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
+    "objectID": "IT-Systeme_Softwarelösungen.html#section",
+    "href": "IT-Systeme_Softwarelösungen.html#section",
+    "title": "IT-Systeme und Softwarelösungen",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
+    "crumbs": [
+      "02 IT-Systeme und Softwarelösungen"
+    ]
+  },
+  {
     "objectID": "Softwareentwicklung_Vorgehensmodelle.html#theorie-und-praxis",
     "href": "Softwareentwicklung_Vorgehensmodelle.html#theorie-und-praxis",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
     "section": "Theorie und Praxis …",
     "text": "Theorie und Praxis …\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuelle: memecenter.com",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -306,7 +254,7 @@
     "section": "Der “Oldie”: Das Wasserfall-Modell",
     "text": "Der “Oldie”: Das Wasserfall-Modell\n\nSkógafoss in Island\nQuelle: GettyImages / dertour.de",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -316,7 +264,7 @@
     "section": "Das Wasserfall-Modell grafisch",
     "text": "Das Wasserfall-Modell grafisch\n\nQuelle: it-lernapp.de",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -326,7 +274,7 @@
     "section": "Wasserfall-Modell: Phasenbeschreibung",
     "text": "Wasserfall-Modell: Phasenbeschreibung\n\n\n\n\n\nPhase\n\n\n\n\n1. Anforderungs-analyse\n\n\n2. Entwurf \n\n\n3. Implementierung\n\n\n4. Test\n\n\n5. Einführung \n\n\n6. Wartung \n\n\n\n\n\n\n\nBeschreibung\n\n\n\n\nAnforderungen sammeln\n\n\nSystemarchitektur festlegen\n\n\nProgrammierung\n\n\nQualitätssicherung\n\n\nDeployment beim Kunden\n\n\nFehlerbehebung, Update\n\n\n\n\n\n\n\nErgebnis\n\n\n\n\nLastenheft \n\n\nPflichtenheft, Architektur\n\n\nQuellcode\n\n\nTestberichte\n\n\nProduktivsystem \n\n\nPatches, neue Versionen\n\n\n\n\n\nUnterschied Lastenheft vs. Pflichtenheft: Lastenheft: WAS Auftraggeber braucht; Verfasser: Auftraggeber\nPflichtenheft: WIE Auftragnehmer die Anforderungen umsetzt; Verfasser: Auftragnehmer\nWann Benutzerbeteiligung? Nur am Anfang Weitere Änderungen danach -&gt; neuer Auftrag!",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -336,7 +284,7 @@
     "section": "Wasserfall-Modell: Geschichte, Einsatz",
     "text": "Wasserfall-Modell: Geschichte, Einsatz\n\nBereits 1956 von Herbert D. Benington beschrieben\nVortrag 1983 neu aufgelegt\nBeschreibung 1970 von Winston W. Royce (ohne Bezeichnung Wasserfall)\nBegriff “Wasserfallmodell” später von Barry Boehm geprägt\n\n\nGeeignet für Projekte mit stabilen, klar definierten Anforderungen und regulatorischen Vorgaben\nBeispiele: Medizintechnik, Pharmazie, Maschinenbau",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -346,7 +294,7 @@
     "section": "Wasserfall-Modell: Vorteile",
     "text": "Wasserfall-Modell: Vorteile\n\nPhasen klar abgegrenzt\nEinfache Möglichkeiten der Planung und Kontrolle\nKosten und Umfang klar abschätzbar\nACHTUNG: Wenn Anforderungen stabil bleiben!",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -356,7 +304,7 @@
     "section": "Gescheitertes Wasserfall-Projekt: FBI",
     "text": "Gescheitertes Wasserfall-Projekt: FBI\n\n\n\nGeheimdienst FBI: United States Federal Bureau of Investigation\nProjekt: Virtual Case File (VCF), 2000 - 2005,\nsollte völlig veraltetes Fallmanagement-System ersetzen\nKosten: ca. 170 Millionen US-Dollar\nErgebnis: Projekt abgebrochen, nicht nutzbar\n\n\n\nGründe\n\nWiederholte Veränderungen und Erweiterungen der Anforderungen\nVersuch einer plötzlichen, vollständigen Systemumschaltung ohne Übergangsphase\nZu starres Projektmanagement; mangelhafte Kommunikation\nKlassisches Wasserfall-Problem!",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -366,7 +314,7 @@
     "section": "Wasserfall-Modell: Nachteile",
     "text": "Wasserfall-Modell: Nachteile\n\nKlare Abgrenzung der Phasen in komplexen Projekten oft unrealistisch\nFehler werden oft erst am Ende erkannt\nGeringe Flexibilität durch strikten Ablauf",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -376,7 +324,7 @@
     "section": "Wasserfall-Modell: Frage",
     "text": "Wasserfall-Modell: Frage\n\nWas sind die Phasen des klassischen Wasserfallmodells in der Softwareentwicklung?\nA Sprint Planning, Daily Standup, Sprint Review und Retrospektive - iterativ in Zyklen\nB Inception, Elaboration, Construction, Transition - inkrementell mit Meilensteinen\nC Analyse, Design, Implementierung, Test, Wartung - sequentiell ohne Rücksprünge\nD Idee, Prototyp, Markteinführung und Skalierung - phasenweise mit Feedback-Schleifen\n\nRichtig ist C.\n\n\nWasserfallmodell: Lineare Phasen; jede abgeschlossen, bevor nächste beginnt.\nVorteile: Klare Struktur, Dokumentation.\nNachteile: Unflexibel bei Änderungen, Fehler spät erkannt. Heute oft durch agile Methoden ersetzt.",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -386,7 +334,7 @@
     "section": "Das V-Modell",
     "text": "Das V-Modell\n\nQuelle: alphaprogression.com",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -396,7 +344,7 @@
     "section": "Das V-Modell grafisch",
     "text": "Das V-Modell grafisch\n\nDas V-Modell erweitert das Wasserfall-Modell um eine Teststrategie:\nJeder Entwicklungsphase steht eine Testphase gegenüber.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTestphase:\nValidierung Verifikation\n\n\nQuelle: iapm.net",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -406,7 +354,7 @@
     "section": "V-Modell: Geschichte, Einsatz",
     "text": "V-Modell: Geschichte, Einsatz\n\nVorgeschlagen von Barry Boehm 1979\nErweiterung des Wasserfall-Modells\nVerwendung auch bei der Entwicklung  mechatronischer Systeme\n\n\nGeeignet für sicherheitskritische Systeme mit klaren, stabilen Anforderungen, hohem Dokumentationsbedarf und verpflichtenden Prüf- und Abnahmeprozessen\nBeispiele: Zugleitsystem, medizinisches Diagnosesystem",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -416,7 +364,7 @@
     "section": "V-Modell: Vorteile",
     "text": "V-Modell: Vorteile\n\nKlare Struktur, definierter Ablauf\nKlare Zuordnung von Anforderungen und Tests\nGute Fehlererkennung durch Testphasen\nGute Nachvollziehbarkeit und Dokumentation",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -426,7 +374,7 @@
     "section": "Problematisches V-Modell: Bundeswehr",
     "text": "Problematisches V-Modell: Bundeswehr\n\n\nHERKULES-Projekt zur Standardisierung und Modernisierung der IT\nLaufzeit 2006 - 2016; Kosten: über 7 Milliarden Euro\nErgebnis: Systeme z. T. nicht nutzbar; z. T. technisch korrekt, aber sinnlos; z. T. vor der Abnahme schon veraltet\nProjekt umgebaut, neu verhandelt; als “teilweise erfolgreich” deklariert\n\n\nGründe\n\nStarre Anforderungen: tausende Seiten, während sich IT-Landschaft schnell veränderte (Smartphones, Cloud, Cyber-Bedrohungen)\nSpäte Tests; Probleme erst am Ende sichtbar\nDokumentationslast: “Papier statt Produkt”\nGeringe Flexibilität; V-Modell schwierig bei riesigen Projekten\n\n\n\n\nVeränderte IT-Landschaft: Sicherheitsstandards, Hardware-Generationen, Kommunikationswege",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -436,7 +384,7 @@
     "section": "V-Modell: Nachteile",
     "text": "V-Modell: Nachteile\n\nHoher Aufwand für Dokumentation\nHohe Abhängigkeit von Testaktivitäten\nGeringe Flexibilität durch fest vorgegebene Phasen\nAnnahme: Alle Anforderungen von Anfang an vollständig und korrekt erfasst\nIn der Praxis oft nicht der Fall!\nMehr Flexibilität durch wiederholte Durchläufe\n(“Mini-Vs”)? Enorm aufwändig",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -446,7 +394,7 @@
     "section": "V-Modell: Frage",
     "text": "V-Modell: Frage\n\nIm V-Modell steht jeder Entwicklungsphase auf der linken Seite eine entsprechende Testphase auf der rechten Seite gegenüber. Welche Testphase korrespondiert mit der Phase Architektur?\nA Abnahmetest\nB Komponententest\nC Integrationstest\nD Systemtest\n\nRichtig ist C.\nDer Architektur ist der Integrationstest zugeordnet.\nArbeiten die Module zusammen?\nFunktioniert der Datenaustausch zwischen den Komponenten?",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -456,7 +404,7 @@
     "section": "Verifikation vs. Validierung",
     "text": "Verifikation vs. Validierung\n\n\n\n\n\nBegriff\n\n\n\n\nVerifikation  \n\n\nValidierung  \n\n\n\n\n\n\n\nFrage\n\n\n\n\nBauen wir das Produkt richtig?\n\n\nBauen wir das richtige Produkt?\n\n\n\n\n\n\n\nBeispiel\n\n\n\n\nCode-Review, Unit-Test\n\n\nAbnahmetest mit Kunde",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -466,7 +414,7 @@
     "section": "Das Spiral-Modell",
     "text": "Das Spiral-Modell\n\nRekonstruierter Riesen-Ammonit\nQuelle: bio-schmidhol.ch",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -476,7 +424,7 @@
     "section": "Spiral-Modell: Grundidee",
     "text": "Spiral-Modell: Grundidee\n1986 von Barry Boehm beschrieben\nIterativ-inkrementelles Modell\n\nIterativ: Produkt wird in mehreren Durchläufen verbessert\nInkrementell: Produkt wird in Teilen (=Inkrementen) geliefert",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -486,7 +434,7 @@
     "section": "Spiral-Modell: Phasenbeschreibung",
     "text": "Spiral-Modell: Phasenbeschreibung\nKombination aus iterativem Vorgehen und Risiko-Analyse\n\n\n\n\n\nSchritt\n\n\n\n\n1. Ziele festlegen  \n\n\n2. Risiken analysieren  \n\n\n3. Entwicklung  \n\n\n4. Bewertung\n\n\n\n\n\n\n\nBeschreibung\n\n\n\n\nWas soll diese Iteration erreichen?\n\n\nWelche Risiken gibt es? Prototypen bauen\n\n\nImplementierung dieser Iteration inkl. Tests\n\n\nReview mit Stakeholdern  Planung nächste Iteration",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -496,7 +444,7 @@
     "section": "Spiral-Modell grafisch",
     "text": "Spiral-Modell grafisch\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuelle: simpleclub.com / eigene Bearbeitung",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -506,7 +454,7 @@
     "section": "Spiral-Modell: Vorteile",
     "text": "Spiral-Modell: Vorteile\n\n\nGute Kontrolle über Kosten, Ressourcen, Qualität,  v. a. durch zentralen Stellenwert der Risikoanalyse\nGute Abstimmung zwischen Design und technischen Anforderungen\nFrühe, fortlaufende Einbindung von Auftraggebern und Anwendern\nGeeignet für neuartige technische Umgebungen,  wenn Erfahrungswerte fehlen;  Projekte mit hohen technischen Risiken; unklare Anforderungen; wenn Prototypen benötigt werden\nBeispiele: Autonomes Fahrassistenzsystem; Satelliten-Kommunikationssoftware",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -516,7 +464,7 @@
     "section": "Gescheitertes Softwareprojekt: US-Luftfahrtbehörde",
     "text": "Gescheitertes Softwareprojekt: US-Luftfahrtbehörde\n\n\nUS-Luftfahrtbehörde FAA (Federal Aviation Administration) wollte  AAS = Advanced Automation System entwickeln\nLaufzeit 1981 - 1994; Kosten &gt; 2,6 Milliarden US-Dollar\nErgebnis: Abbruch; stattdessen inkrementell gesteuerte Teilprojekte\n\n\nGründe\n\nNicht als Spiralmodell konzipiert, aber z. T. so gehandhabt\nStändige Änderungen an Anforderungen: Endlosschleife (Loop of Death)\nMeilensteine ignoriert, Tests aufgeschoben\nUnrealistische Verfügbarkeit (&lt; 3s Ausfallzeit/Jahr); Risikomanagement hätte das früh entschärfen müssen\n\n\n\n\nMeilensteine ignoriert; besser wäre: vertraglich vereinbarte Zwischenstände fixieren Tests aufgeschoben: z. B. viel zu später Belastungstest: zu wenige Displays gleichzeitig stabil betreibbar",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -526,7 +474,7 @@
     "section": "Spiral-Modell: Nachteile",
     "text": "Spiral-Modell: Nachteile\n\nHoher Management-Aufwand\nViele Entscheidungen erforderlich -&gt; Verzögerungen\nSetzt Wissen über Risikoanalyse und Risikomanagement voraus;\nin der Praxis oft begrenzt!\nUngeeignet für kleinere Projekte mit geringem Risiko",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -536,7 +484,7 @@
     "section": "Spiral-Modell: Problematische Darstellung (1)",
     "text": "Spiral-Modell: Problematische Darstellung (1)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWo beginnt die Spirale?\nWelcher Schritt ist der zweite?\nWo endet die Spirale?",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -546,7 +494,7 @@
     "section": "Spiral-Modell: Problematische Darstellung (2)",
     "text": "Spiral-Modell: Problematische Darstellung (2)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIn welcher Reihenfolge sind die Quadranten angeordnet?\nWas ist die erste, zweite und dritte Phase zu Beginn (innen)?\nIn welcher Richtung verläuft die Spirale (-&gt; Uhr)?",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -556,7 +504,7 @@
     "section": "Vergleich der drei Modelle",
     "text": "Vergleich der drei Modelle\n\n\n\n\n\n\nModell\n\n\n\n\nWasserfall\n\n\nV-Modell  \n\n\nSpiralmodell  \n\n\n\n\n\n\n\nGeeignet für?\n\n\n\n\nStabile Anforderungen\n\n\nSicherheitskritische Systeme\n\n\nGroße, risikoreiche Projekte\n\n\n\n\n\n\n\nFlexibilität\n\n\n\n\nGering\n\n\nGering  \n\n\nMittel\n\n\n\n\n\n\n\nRisiko\n\n\n\n\nHoch bei Änderungen\n\n\nMittel (frühe Tests)  \n\n\nGering (Risikoanalyse)",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -566,7 +514,7 @@
     "section": "Gruppenarbeit",
     "text": "Gruppenarbeit\nVergleichen Sie die Vorgehensmodelle  Wasserfallmodell, V-Modell, Spiralmodell.\nNennen Sie für jedes Modell:\n\n2 Vorteile\n2 Nachteile und\nein geeignetes Projektszenario.",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -576,7 +524,7 @@
     "section": "V-Modell, detaillierter",
     "text": "V-Modell, detaillierter\n\n\n\n\n\n\n\n\n\n\n\n\nPlanung und Spezifikation Implementierung Verifizierung, Validierung\n\nQuelle: johner-institut.de",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -586,7 +534,7 @@
     "section": "Spiral-Modell, detaillierter",
     "text": "Spiral-Modell, detaillierter\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuelle: scnsoft.de",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -596,7 +544,7 @@
     "section": "Ausblick",
     "text": "Ausblick\nOft mehr Flexibilität benötigt: Agile Methoden\n\nScrum\nKanban\nExtreme Programming (XP)\n\nIterativ, inkrementell, in kurzen Zyklen\nViel Eigenverantwortung für die Teams",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -606,7 +554,7 @@
     "section": "Frage zu Wasserfallmodell (1)",
     "text": "Frage zu Wasserfallmodell (1)\n\nIn welcher Situation ist das Wasserfallmodell gegenüber agilem Vorgehen besonders geeignet?\nA Bei innovativen Projekten mit häufig wechselnden Anforderungen und hoher Unsicherheit\nB Bei Projekten mit stabilen, klar definierten Anforderungen und regulatorischen Vorgaben\nC Bei Start-up-Projekten, die keine feste Deadline und kein fixes Budget haben\nD Bei Projekten mit hoher Unsicherheit und noch nicht klar definierten Zielen\n\nRichtig ist B.\nDas Wasserfallmodell eignet sich besonders für Projekte mit stabilen Anforderungen, z. B. in regulierten Branchen (Medizintechnik, Luftfahrt). Dort müssen alle Anforderungen vorab dokumentiert und genehmigt werden. Bei häufig wechselnden Anforderungen sind agile Methoden besser geeignet.",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -616,7 +564,7 @@
     "section": "Frage zu Wasserfallmodell (2)",
     "text": "Frage zu Wasserfallmodell (2)\n\nWelcher grundlegende Unterschied besteht zwischen dem Wasserfallmodell und agilen Vorgehensweisen?\nA Agile Methoden erfordern keinerlei Dokumentation, das Wasserfallmodell hingegen schon\nB Das Wasserfallmodell ist grundsätzlich schneller als agile Methoden\nC Das Wasserfallmodell wird nur für kleine Projekte eingesetzt, agile nur für große\nD Das Wasserfallmodell durchläuft die Phasen sequenziell und linear, während agile Methoden iterativ und inkrementell in kurzen Zyklen arbeiten\n\nRichtig ist D. Hohe Prüfungswahrscheinlichkeit!\nWasserfallmodell: Phasen (Anforderungen, Entwurf, Implementierung, Test, Betrieb) werden strikt nacheinander durchlaufen. Rückschritte aufwändig. Agile Methoden arbeiten in kurzen Iterationen (z. B. Sprints), liefern regelmäßig lauffähige Software-Inkremente. Dadurch frühes Feedback und flexible Anpassungen an geänderte Anforderungen.",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
@@ -626,17 +574,297 @@
     "section": "Frage V-Modell vs. Wasserfallmodell",
     "text": "Frage V-Modell vs. Wasserfallmodell\nWorin liegt der Vorteil des V-Modells gegenüber dem Wasserfallmodell?\n\nZu jeder Entwicklungsphase wird gleichzeitig der passende Testfall definiert — Fehler werden systematischer und früher erkannt.\nEs ist in Behörden und regulierten Branchen verbreitet.",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
     ]
   },
   {
-    "objectID": "Softwareentwicklung_Vorgehensmodelle.html#vielen-dank",
-    "href": "Softwareentwicklung_Vorgehensmodelle.html#vielen-dank",
+    "objectID": "Softwareentwicklung_Vorgehensmodelle.html#section",
+    "href": "Softwareentwicklung_Vorgehensmodelle.html#section",
     "title": "Vorgehensmodelle in der Softwareentwicklung",
-    "section": "Vielen Dank!",
-    "text": "Vielen Dank!\n\n\n\n\n\n\n\n\n\n\nViel Erfolg bei allem!",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg!",
     "crumbs": [
-      "Vorgehensmodelle in der Softwareentwicklung"
+      "02a Vorgehensmodelle in der Softwareentwicklung"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lokaler-computer-experte",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lokaler-computer-experte",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lokaler Computer-Experte …",
+    "text": "Lokaler Computer-Experte …\n\n\n\n\n\n\n\n\n\nKein echtes UML!\n\nQuelle: https://xkcd.com/627/",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#uml-diagramm-übersicht",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#uml-diagramm-übersicht",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "UML Diagramm-Übersicht",
+    "text": "UML Diagramm-Übersicht\n\nQuelle: esb-dev.github.io",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#ein-echtes-aktivitätsdiagramm",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#ein-echtes-aktivitätsdiagramm",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Ein “echtes” Aktivitätsdiagramm",
+    "text": "Ein “echtes” Aktivitätsdiagramm\n\n\n\n\n\nbildet die von einem System ausgeführten Aktivitäten ab\nzählt zu den Verhaltensdiagrammen in der UML\n\n\n\n\n\n\n\n\nStartknoten\nAktion\nKonnektor\nEndknoten",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Bibliothek",
+    "text": "Aufgabe: Bibliothek\n\nStellen Sie sich vor, Sie besuchen die Bibliothek, um ein Buch auszuleihen.\nErstellen Sie ein Aktivitätsdiagramm, das den gesamten Ablauf Ihres Besuchs in der Bibliothek beschreibt.\n\nSie betreten die Bibliothek.\nSie gehen zur Buchabteilung und suchen ein Buch.\nSie prüfen, ob das Buch ausleihbar ist.\nSie verlassen die Bibliothek.\n\nErstellen Sie das Aktivitäts-Diagramm mit draw.io. Speichern Sie es so, dass Sie es in der Folge weiter nutzen und verändern können.",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Bibliothek",
+    "text": "Lösung: Bibliothek",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-verzweigung",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-verzweigung",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aktivitätsdiagramm: Verzweigung",
+    "text": "Aktivitätsdiagramm: Verzweigung",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-verzweigung",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-verzweigung",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Bibliothek, Verzweigung",
+    "text": "Aufgabe: Bibliothek, Verzweigung\n\nSie besuchen die Bibliothek, um ein Buch auszuleihen.\nErstellen Sie ein Aktivitätsdiagramm mit Verzweigung.\n\nSie betreten die Bibliothek.\nSie suchen und finden ein Buch.\nSie prüfen, ob es ausleihbar ist.\nWenn ja (Buch ausleihbar):\n\nSie gehen zur Ausleihtheke.\nSie leihen das Buch aus.\nSie verlassen die Bibliothek.\n\nWenn nein (Buch nicht ausleihbar):\n\nPrüfen, ob Sie noch ein anderes Buch suchen\nFalls ja:\n\nBuch suchen\n\nFalls nein:\n\nSie verlassen die Bibliothek.",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-verzweigung",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-verzweigung",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Bibliothek, Verzweigung",
+    "text": "Lösung: Bibliothek, Verzweigung",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-parallel",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-parallel",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Bibliothek, parallel",
+    "text": "Aufgabe: Bibliothek, parallel\n\n\nWie zuletzt\nSie besuchen die Bibliothek, um ein Buch auszuleihen.\n\nSie betreten die Bibliothek.\nSie suchen und finden ein Buch.\nSie prüfen, ob es ausleihbar ist.\nWenn ja (Buch ausleihbar):\n\nSie gehen zur Ausleihtheke.\nSie leihen das Buch aus.\nSie verlassen die Bibliothek.\n\nWenn nein (Buch nicht ausleihbar):\n\nPrüfen, ob Sie noch ein anderes Buch suchen\nFalls ja:\n\nBuch suchen\n\nFalls nein:\n\nSie verlassen die Bibliothek.\n\n\n\n\nNeu\nNach der Ausleihe laufen vor dem Verlassen der Bibo zwei Prozesse parallel:\n\nBibliotheksdatenbank muss das ausgeliehene Buch registrieren\nArbeitskraft am Schalter stellt Ausleihbeleg aus.",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-parallel",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-parallel",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Bibliothek, parallel",
+    "text": "Lösung: Bibliothek, parallel",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-mit-swimlanes",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-bibliothek-mit-swimlanes",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Bibliothek mit Swimlanes",
+    "text": "Aufgabe: Bibliothek mit Swimlanes\n\nDiagramm wie bisher, mit parallelen Prozessen vor dem Verlassen der Bibliothek.\nNeu: Kennzeichnen Sie die Verantwortlichkeiten anhand von Swimlanes.",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-mit-swimlanes",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-bibliothek-mit-swimlanes",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Bibliothek mit Swimlanes",
+    "text": "Lösung: Bibliothek mit Swimlanes",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-übersicht",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aktivitätsdiagramm-übersicht",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aktivitätsdiagramm: Übersicht",
+    "text": "Aktivitätsdiagramm: Übersicht",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramme",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramme",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Anwendungsfalldiagramme",
+    "text": "Anwendungsfalldiagramme\nWas ist ein Anwendungsfall?\n\nVerhalten, das ein modelliertes System nach außen anbietet\nPerspektive: Nutzer\n\n\nWas ist ein Anwendungsfall-Diagramm (Use-Case-Diagramm)?\n\nZeigt das externe Verhalten eines Systems aus Sicht der Nutzer\nBeantwortet die Frage:\nWas soll mein geplantes System eigentlich leisten?",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Anwendungsfalldiagramm: Yachthafen",
+    "text": "Anwendungsfalldiagramm: Yachthafen\n\n\nLiegeplatzverwaltung\n\nProjekt: Softwarekomponente für Vermietung von Liegeplätzen\nTeil des Yachthafen-Managements\n\nAnforderungen:\n\n\nKunden können Liegeplatz mieten und kündigen\nKunden können sich im Yachthafen mit Yacht an- und abmelden\nMitarbeiter können einzelne Liegeplätze für Wartung sperren\nNutzer des Programms können aktuelle Liegeplatzbelegung ansehen\n\n\nProjektteam:\n\nobjektorientierte Entwicklung\nUML zur Planung\n\n\n\nQuelle: PaterMcFly, Wikimedia Commons\n\nNächster Schritt in Softwareentwicklung?\nWie können sich Entwickler einen Überblick über alle Anwendungsfälle verschaffen?",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen-1",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#anwendungsfalldiagramm-yachthafen-1",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Anwendungsfalldiagramm: Yachthafen",
+    "text": "Anwendungsfalldiagramm: Yachthafen",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-grundelemente",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-grundelemente",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Use-Case-Diagramm: Grundelemente",
+    "text": "Use-Case-Diagramm: Grundelemente",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-generalisierung",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-generalisierung",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Use-Case-Diagramm: Generalisierung",
+    "text": "Use-Case-Diagramm: Generalisierung\n\n\n \n\nGeneralisierung / Spezialisierung\n\nzeigt Beziehung zwischen allgemeinem und spezialisiertem Element\nkann sowohl zwischen Anwendungsfällen als auch zwischen Akteuren dargestellt werden\nPfeilrichtung beachten:  Vom speziellen zum generellen Element!",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-bibliothek",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-bibliothek",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Use-Case-D. Bibliothek",
+    "text": "Aufgabe: Use-Case-D. Bibliothek\n\nBibliothek möchte neues System einführen zur Automatisierung:\n\nAusleihe von Büchern\nBenutzerverwaltung\nBücherverwaltung\n\nAufgabe: Use-Case-Diagramm\nAnforderungen\n\nBenutzer kann Bücher ausleihen, Bücher zurückgeben und seinen Kontostand für ausgeliehene Bücher überprüfen\nPremium-Benutzer kann zusätzlich Bücher vorbestellen\nBibliothekar kann neue Benutzer registrieren, Bücher hinzufügen und Bücher entfernen\nChef-Bibliothekar kann zusätzlich Berichte über die Ausleihe erstellen und die Verwaltung der Bibliothek übernehmen",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-bibliothek",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-bibliothek",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Use-Case-D. Bibliothek",
+    "text": "Lösung: Use-Case-D. Bibliothek",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-include",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-include",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Use-Case-D.: <<include>>",
+    "text": "Use-Case-D.: &lt;&lt;include&gt;&gt;\n\n\nEin Anwendungsfall führt immer einen anderen mit aus\nPflicht-Einbindung\nincludierter Use Case ist wiederverwendbar\nPfeilrichtung: vom Basis-Use-Case zum inkludierten Use-Case",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-include",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-include",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Use-Case-D., include",
+    "text": "Aufgabe: Use-Case-D., include\nBibliothek, wie zuletzt\nNeue Beziehungen\n\nAusleihen von Büchern enthält immer Berechtigungs-Prüfung\nRegistrieren eines Benutzers: immer Bestätigungs-Email\n\nUse-Case-Diagramm zeichnen.",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-include",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-include",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Use-Case-D., include",
+    "text": "Lösung: Use-Case-D., include",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-extend",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-d.-extend",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Use-Case-D.: <<extend>>",
+    "text": "Use-Case-D.: &lt;&lt;extend&gt;&gt;\n\n\n\nEin Anwendungsfall führt optional einen anderen mit aus\nErweiterung unter bestimmten Bedingungen\nAchtung: Pfeilrichtung vom erweiternden Anwendungsfall zum Basis-Use-Case\nAnders als bei &lt;&lt;include&gt;&gt;!!\nB ist Basis-Use-Case, A ist extended use case",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-extend",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#aufgabe-use-case-d.-extend",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Aufgabe: Use-Case-D., extend",
+    "text": "Aufgabe: Use-Case-D., extend\nBibliothek, wie zuletzt, mit include\nNeue Sonderfälle\n\nBücher zurückgeben: manchmal müssen Gebühren erhoben werden\n-&gt; erweitert den Use Case “Bücher zurückgeben”\nWenn Bibliothekar ein Buch hinzufügt:  manchmal müssen Buchinformationen validiert werden,  wenn sie unvollständig sind\n\nAufgabe: Use-Case-Diagramm mit zwei Conditions",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-extend",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#lösung-use-case-d.-extend",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Lösung: Use-Case-D., extend",
+    "text": "Lösung: Use-Case-D., extend",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-so-klappts",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#use-case-diagramm-so-klappts",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "Use-Case-Diagramm: So klappt’s",
+    "text": "Use-Case-Diagramm: So klappt’s\n\n\nInclude (zwingende Folge) und extend (optionale Folge) gut unterscheiden\nPfeilrichtungen beachten:\n\nGeneralisierung / Spezialisierung: Vom speziellen zum generellen Element\nBeispiel: vom Premium-Benutzer zum Benutzer\n&lt;&lt;include&gt;&gt;: vom Basis-Use-Case zum inkludierten Use-Case\nBeispiel: von Bücher ausleihen zu Berechtigung prüfen\n&lt;&lt;extend&gt;&gt;: vom erweiternden Anwendungsfall zum Basis-Use-Case\nBeispiel: von Gebühren erheben zu Bücher zurückgeben\n\nUse-Case-Diagramm ist statisch\nNicht für Abläufe verwenden!",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
+    ]
+  },
+  {
+    "objectID": "UML_Aktivitätsd-Use-Case-D.html#section",
+    "href": "UML_Aktivitätsd-Use-Case-D.html#section",
+    "title": "UML:  Aktivitätsdiagramm Use-Case-Diagramm",
+    "section": "",
+    "text": "©torange.biz CC-BY 4.0\n\n\nViel Erfolg mit UML!",
+    "crumbs": [
+      "03b UML Aktivitätsdiagramm, Anwendungsfalldiagramm (= Use Case-Diagramm)"
     ]
   }
 ]
